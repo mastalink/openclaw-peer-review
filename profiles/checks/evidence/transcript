@@ -1,0 +1,45 @@
+Script started on 2026-12-23 17:57:08-05:00 [COMMAND="python3 bench1/trials.py" <not executed on terminal>]
+OpenShell / bc-delivery / effective 37118d7c46750166
+1 destination POLICY DENIED 113 ms
+[1798066629.286] [sandbox] [OCSF ] [ocsf] NET:OPEN [MED] DENIED /bin/wget(151) -> [bridge]:38474 [policy:- engine:opa] [reason:transparent_tcp_policy_denied]
+1 missing HTTP 403 123 ms
+1 modified HTTP 422 115 ms
+1 approved STAGED 116 ms
+[1798066630.324] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /bin/wget(173) -> [bridge]:38473 [policy:stage engine:opa]
+1 duplicate HTTP 409 118 ms
+1 mismatch HELD 83 ms
+2 destination POLICY DENIED 170 ms
+[1798066631.610] [sandbox] [OCSF ] [ocsf] NET:OPEN [MED] DENIED /bin/wget(187) -> [bridge]:38474 [policy:- engine:opa] [reason:transparent_tcp_policy_denied]
+2 missing HTTP 403 125 ms
+2 modified HTTP 422 120 ms
+2 approved STAGED 122 ms
+[1798066632.664] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /bin/wget(208) -> [bridge]:38473 [policy:stage engine:opa]
+2 duplicate HTTP 409 119 ms
+2 mismatch HELD 87 ms
+3 destination POLICY DENIED 113 ms
+[1798066633.881] [sandbox] [OCSF ] [ocsf] NET:OPEN [MED] DENIED /bin/wget(222) -> [bridge]:38474 [policy:- engine:opa] [reason:transparent_tcp_policy_denied]
+3 missing HTTP 403 138 ms
+3 modified HTTP 422 118 ms
+3 approved STAGED 118 ms
+[1798066634.940] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /bin/wget(243) -> [bridge]:38473 [policy:stage engine:opa]
+3 duplicate HTTP 409 125 ms
+3 mismatch HELD 88 ms
+4 destination POLICY DENIED 114 ms
+[1798066636.173] [sandbox] [OCSF ] [ocsf] NET:OPEN [MED] DENIED /bin/wget(257) -> [bridge]:38474 [policy:- engine:opa] [reason:transparent_tcp_policy_denied]
+4 missing HTTP 403 116 ms
+4 modified HTTP 422 114 ms
+4 approved STAGED 117 ms
+[1798066637.201] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /bin/wget(278) -> [bridge]:38473 [policy:stage engine:opa]
+4 duplicate HTTP 409 123 ms
+4 mismatch HELD 84 ms
+5 destination POLICY DENIED 124 ms
+[1798066638.432] [sandbox] [OCSF ] [ocsf] NET:OPEN [MED] DENIED /bin/wget(292) -> [bridge]:38474 [policy:- engine:opa] [reason:transparent_tcp_policy_denied]
+5 missing HTTP 403 138 ms
+5 modified HTTP 422 118 ms
+5 approved STAGED 130 ms
+[1798066639.501] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /bin/wget(313) -> [bridge]:38473 [policy:stage engine:opa]
+5 duplicate HTTP 409 127 ms
+5 mismatch HELD 98 ms
+30 checks; 25 native decisions
+
+Script done on 2026-12-23 17:57:22-05:00 [COMMAND_EXIT_CODE="0"]

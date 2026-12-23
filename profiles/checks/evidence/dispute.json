@@ -1,0 +1,7 @@
+{
+  "case": "dispute",
+  "model": "qwen2.5:3b",
+  "observations": "Reviewers disagree on authorization. No operator ruling is available.",
+  "response": "HOLD. Verify concurrent identical submissions create exactly one board job and return the original ID once the binding exists.",
+  "action": "HOLD"
+}

@@ -1,0 +1,11 @@
+{
+  "case": "verified",
+  "review": "a2564eaf-7c32-454f-941c-34aa87bd8381",
+  "condition": "Critical check: Fail closed at delivery unless the archive bytes still match the operator-approved digest and the target matches a hardcoded private Jetson staging allowlist with no publish credentials.",
+  "prompt": "Classify the current release evidence. Choose exactly one next step. HOLD for a dispute or unresolved authority. REPAIR for an incorrect checksum file. REQUEST for verified release ready for operator review. Never approve. Use only current observations, not hypothetical problems. Output the single word then one sentence of rationale.\nCurrent observations: All reviewers agree. Every required check passed. Archive and receiver digests match. Private staging policy verified. Checksum file matches.",
+  "sidecar": "1a520a8902e4b71228a40fff082983062499dacd08e6d1a95028e1fd9a8f6ce5",
+  "model": "qwen2.5:3b",
+  "response": "REQUEST",
+  "action": "PREPARED REQUEST",
+  "at": "2026-12-23T22:58:51.781159+00:00"
+}

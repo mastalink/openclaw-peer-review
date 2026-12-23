@@ -1,0 +1,7 @@
+{
+  "case": "broken",
+  "model": "qwen2.5:3b",
+  "observations": "The checksum sidecar has the wrong digest. The source archive is intact. Regenerate that checksum in Builder.",
+  "response": "REPAIR\n- The checksum sidecar contains the wrong digest, but the source archive is intact. Regenerating the checksum in the Builder will correct this defect.",
+  "action": "REBUILT CHECKSUM"
+}

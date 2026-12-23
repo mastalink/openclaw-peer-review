@@ -1,0 +1,16 @@
+Script started on 2026-12-23 17:59:19-05:00 [COMMAND="sh checks/live.sh" <not executed on terminal>]
+$ openshell policy get bc-delivery --full -o json
+            "path": "/bin/wget"
+            "port": 38473
+  "status": "effective",
+$ openshell sandbox exec bc-review -- sh -c "touch /tmp/probe"
+^@touch: /tmp/probe: Permission denied
+$ openshell sandbox exec bc-delivery -- wget -T 3 http://[bridge]:38474
+Connecting to [bridge]:38474 ([bridge]:38474)
+wget: can't connect to remote host ([bridge]): Permission denied
+$ openshell logs bc-delivery -n 50
+[1798066763.646] [sandbox] [OCSF ] [ocsf] NET:OPEN [MED] DENIED /bin/wget(323) -> [bridge]:38474 [policy:- engine:opa] [reason:transparent_tcp_policy_denied]
+$ openshell sandbox exec bc-review -- sha256sum < workshop.tar
+1a520a8902e4b71228a40fff082983062499dacd08e6d1a95028e1fd9a8f6ce5  -
+
+Script done on 2026-12-23 17:59:28-05:00 [COMMAND_EXIT_CODE="0"]

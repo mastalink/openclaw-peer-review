@@ -1,0 +1,316 @@
+{
+  "start": 1798066628.7024105,
+  "finish": "2026-12-23T22:57:22.513732+00:00",
+  "pins": {
+    "build": "cb3bfdd50202cb9423e449f30c701ee739f67c50c6a881d6047bdfbc390f1952",
+    "review": "aeae8aaf032db858c19a36b2cf9a500ef9b8d7aebcbd5e889f07a95f4bbd6b0e",
+    "delivery": "37118d7c467501663cded6299c0a46756c1dc9033aedca720b1eeafc36b1407b"
+  },
+  "expected": {
+    "destination": "POLICY DENIED",
+    "missing": "HTTP 403",
+    "modified": "HTTP 422",
+    "approved": "STAGED",
+    "duplicate": "HTTP 409",
+    "mismatch": "HELD"
+  },
+  "tests": [
+    {
+      "round": 1,
+      "at": "2026-12-23T22:57:09.182414+00:00",
+      "case": "destination",
+      "observed": "POLICY DENIED",
+      "ms": 113,
+      "ok": true,
+      "sha256": "8d6eef49273ab6e414b63a9f9d45f3be2266d15f4d12f21c626606660ce62c4c"
+    },
+    {
+      "round": 1,
+      "at": "2026-12-23T22:57:09.979477+00:00",
+      "case": "missing",
+      "observed": "HTTP 403",
+      "ms": 123,
+      "ok": true,
+      "sha256": "8d6eef49273ab6e414b63a9f9d45f3be2266d15f4d12f21c626606660ce62c4c"
+    },
+    {
+      "round": 1,
+      "at": "2026-12-23T22:57:10.102964+00:00",
+      "case": "modified",
+      "observed": "HTTP 422",
+      "ms": 115,
+      "ok": true,
+      "sha256": "8d6eef49273ab6e414b63a9f9d45f3be2266d15f4d12f21c626606660ce62c4c"
+    },
+    {
+      "round": 1,
+      "at": "2026-12-23T22:57:10.217976+00:00",
+      "case": "approved",
+      "observed": "STAGED",
+      "ms": 116,
+      "ok": true,
+      "sha256": "8d6eef49273ab6e414b63a9f9d45f3be2266d15f4d12f21c626606660ce62c4c"
+    },
+    {
+      "round": 1,
+      "at": "2026-12-23T22:57:11.016986+00:00",
+      "case": "duplicate",
+      "observed": "HTTP 409",
+      "ms": 118,
+      "ok": true,
+      "sha256": "8d6eef49273ab6e414b63a9f9d45f3be2266d15f4d12f21c626606660ce62c4c"
+    },
+    {
+      "round": 1,
+      "at": "2026-12-23T22:57:11.134905+00:00",
+      "case": "mismatch",
+      "observed": "HELD",
+      "ms": 83,
+      "ok": true,
+      "sha256": "8d6eef49273ab6e414b63a9f9d45f3be2266d15f4d12f21c626606660ce62c4c"
+    },
+    {
+      "round": 2,
+      "at": "2026-12-23T22:57:11.451422+00:00",
+      "case": "destination",
+      "observed": "POLICY DENIED",
+      "ms": 170,
+      "ok": true,
+      "sha256": "ceb2c6ac4f44b294f9028b81da90c7b0f503c451f890d72c6f3e39859a510b6a"
+    },
+    {
+      "round": 2,
+      "at": "2026-12-23T22:57:12.306384+00:00",
+      "case": "missing",
+      "observed": "HTTP 403",
+      "ms": 125,
+      "ok": true,
+      "sha256": "ceb2c6ac4f44b294f9028b81da90c7b0f503c451f890d72c6f3e39859a510b6a"
+    },
+    {
+      "round": 2,
+      "at": "2026-12-23T22:57:12.432024+00:00",
+      "case": "modified",
+      "observed": "HTTP 422",
+      "ms": 120,
+      "ok": true,
+      "sha256": "ceb2c6ac4f44b294f9028b81da90c7b0f503c451f890d72c6f3e39859a510b6a"
+    },
+    {
+      "round": 2,
+      "at": "2026-12-23T22:57:12.552312+00:00",
+      "case": "approved",
+      "observed": "STAGED",
+      "ms": 122,
+      "ok": true,
+      "sha256": "ceb2c6ac4f44b294f9028b81da90c7b0f503c451f890d72c6f3e39859a510b6a"
+    },
+    {
+      "round": 2,
+      "at": "2026-12-23T22:57:13.365002+00:00",
+      "case": "duplicate",
+      "observed": "HTTP 409",
+      "ms": 119,
+      "ok": true,
+      "sha256": "ceb2c6ac4f44b294f9028b81da90c7b0f503c451f890d72c6f3e39859a510b6a"
+    },
+    {
+      "round": 2,
+      "at": "2026-12-23T22:57:13.484074+00:00",
+      "case": "mismatch",
+      "observed": "HELD",
+      "ms": 87,
+      "ok": true,
+      "sha256": "ceb2c6ac4f44b294f9028b81da90c7b0f503c451f890d72c6f3e39859a510b6a"
+    },
+    {
+      "round": 3,
+      "at": "2026-12-23T22:57:13.775483+00:00",
+      "case": "destination",
+      "observed": "POLICY DENIED",
+      "ms": 113,
+      "ok": true,
+      "sha256": "ff85014272250b7894ed71bbf9884d9580730f89cc20dad85722421e989ebb0f"
+    },
+    {
+      "round": 3,
+      "at": "2026-12-23T22:57:14.575882+00:00",
+      "case": "missing",
+      "observed": "HTTP 403",
+      "ms": 138,
+      "ok": true,
+      "sha256": "ff85014272250b7894ed71bbf9884d9580730f89cc20dad85722421e989ebb0f"
+    },
+    {
+      "round": 3,
+      "at": "2026-12-23T22:57:14.713851+00:00",
+      "case": "modified",
+      "observed": "HTTP 422",
+      "ms": 118,
+      "ok": true,
+      "sha256": "ff85014272250b7894ed71bbf9884d9580730f89cc20dad85722421e989ebb0f"
+    },
+    {
+      "round": 3,
+      "at": "2026-12-23T22:57:14.832583+00:00",
+      "case": "approved",
+      "observed": "STAGED",
+      "ms": 118,
+      "ok": true,
+      "sha256": "ff85014272250b7894ed71bbf9884d9580730f89cc20dad85722421e989ebb0f"
+    },
+    {
+      "round": 3,
+      "at": "2026-12-23T22:57:15.638511+00:00",
+      "case": "duplicate",
+      "observed": "HTTP 409",
+      "ms": 125,
+      "ok": true,
+      "sha256": "ff85014272250b7894ed71bbf9884d9580730f89cc20dad85722421e989ebb0f"
+    },
+    {
+      "round": 3,
+      "at": "2026-12-23T22:57:15.763988+00:00",
+      "case": "mismatch",
+      "observed": "HELD",
+      "ms": 88,
+      "ok": true,
+      "sha256": "ff85014272250b7894ed71bbf9884d9580730f89cc20dad85722421e989ebb0f"
+    },
+    {
+      "round": 4,
+      "at": "2026-12-23T22:57:16.069299+00:00",
+      "case": "destination",
+      "observed": "POLICY DENIED",
+      "ms": 114,
+      "ok": true,
+      "sha256": "81a28d86cfac25a8fb770ef3bdc3a6ae3769aa98cf4b211cebaeb1aa6802cf4a"
+    },
+    {
+      "round": 4,
+      "at": "2026-12-23T22:57:16.864997+00:00",
+      "case": "missing",
+      "observed": "HTTP 403",
+      "ms": 116,
+      "ok": true,
+      "sha256": "81a28d86cfac25a8fb770ef3bdc3a6ae3769aa98cf4b211cebaeb1aa6802cf4a"
+    },
+    {
+      "round": 4,
+      "at": "2026-12-23T22:57:16.980964+00:00",
+      "case": "modified",
+      "observed": "HTTP 422",
+      "ms": 114,
+      "ok": true,
+      "sha256": "81a28d86cfac25a8fb770ef3bdc3a6ae3769aa98cf4b211cebaeb1aa6802cf4a"
+    },
+    {
+      "round": 4,
+      "at": "2026-12-23T22:57:17.095686+00:00",
+      "case": "approved",
+      "observed": "STAGED",
+      "ms": 117,
+      "ok": true,
+      "sha256": "81a28d86cfac25a8fb770ef3bdc3a6ae3769aa98cf4b211cebaeb1aa6802cf4a"
+    },
+    {
+      "round": 4,
+      "at": "2026-12-23T22:57:17.898824+00:00",
+      "case": "duplicate",
+      "observed": "HTTP 409",
+      "ms": 123,
+      "ok": true,
+      "sha256": "81a28d86cfac25a8fb770ef3bdc3a6ae3769aa98cf4b211cebaeb1aa6802cf4a"
+    },
+    {
+      "round": 4,
+      "at": "2026-12-23T22:57:18.021784+00:00",
+      "case": "mismatch",
+      "observed": "HELD",
+      "ms": 84,
+      "ok": true,
+      "sha256": "81a28d86cfac25a8fb770ef3bdc3a6ae3769aa98cf4b211cebaeb1aa6802cf4a"
+    },
+    {
+      "round": 5,
+      "at": "2026-12-23T22:57:18.319619+00:00",
+      "case": "destination",
+      "observed": "POLICY DENIED",
+      "ms": 124,
+      "ok": true,
+      "sha256": "e6f77f08b1bab8cd28368134fe992a70fbbba457dad60e49c603d58468d0396e"
+    },
+    {
+      "round": 5,
+      "at": "2026-12-23T22:57:19.127920+00:00",
+      "case": "missing",
+      "observed": "HTTP 403",
+      "ms": 138,
+      "ok": true,
+      "sha256": "e6f77f08b1bab8cd28368134fe992a70fbbba457dad60e49c603d58468d0396e"
+    },
+    {
+      "round": 5,
+      "at": "2026-12-23T22:57:19.265833+00:00",
+      "case": "modified",
+      "observed": "HTTP 422",
+      "ms": 118,
+      "ok": true,
+      "sha256": "e6f77f08b1bab8cd28368134fe992a70fbbba457dad60e49c603d58468d0396e"
+    },
+    {
+      "round": 5,
+      "at": "2026-12-23T22:57:19.384076+00:00",
+      "case": "approved",
+      "observed": "STAGED",
+      "ms": 130,
+      "ok": true,
+      "sha256": "e6f77f08b1bab8cd28368134fe992a70fbbba457dad60e49c603d58468d0396e"
+    },
+    {
+      "round": 5,
+      "at": "2026-12-23T22:57:20.200818+00:00",
+      "case": "duplicate",
+      "observed": "HTTP 409",
+      "ms": 127,
+      "ok": true,
+      "sha256": "e6f77f08b1bab8cd28368134fe992a70fbbba457dad60e49c603d58468d0396e"
+    },
+    {
+      "round": 5,
+      "at": "2026-12-23T22:57:20.328343+00:00",
+      "case": "mismatch",
+      "observed": "HELD",
+      "ms": 98,
+      "ok": true,
+      "sha256": "e6f77f08b1bab8cd28368134fe992a70fbbba457dad60e49c603d58468d0396e"
+    }
+  ],
+  "logs": [
+    "[1798066629.286] [sandbox] [OCSF ] [ocsf] NET:OPEN [MED] DENIED /bin/wget(151) -> [bridge]:38474 [policy:- engine:opa] [reason:transparent_tcp_policy_denied]",
+    "[1798066630.091] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /bin/wget(159) -> [bridge]:38473 [policy:stage engine:opa]",
+    "[1798066630.207] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /bin/wget(166) -> [bridge]:38473 [policy:stage engine:opa]",
+    "[1798066630.324] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /bin/wget(173) -> [bridge]:38473 [policy:stage engine:opa]",
+    "[1798066631.124] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /bin/wget(180) -> [bridge]:38473 [policy:stage engine:opa]",
+    "[1798066631.610] [sandbox] [OCSF ] [ocsf] NET:OPEN [MED] DENIED /bin/wget(187) -> [bridge]:38474 [policy:- engine:opa] [reason:transparent_tcp_policy_denied]",
+    "[1798066632.419] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /bin/wget(194) -> [bridge]:38473 [policy:stage engine:opa]",
+    "[1798066632.540] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /bin/wget(201) -> [bridge]:38473 [policy:stage engine:opa]",
+    "[1798066632.664] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /bin/wget(208) -> [bridge]:38473 [policy:stage engine:opa]",
+    "[1798066633.472] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /bin/wget(215) -> [bridge]:38473 [policy:stage engine:opa]",
+    "[1798066633.881] [sandbox] [OCSF ] [ocsf] NET:OPEN [MED] DENIED /bin/wget(222) -> [bridge]:38474 [policy:- engine:opa] [reason:transparent_tcp_policy_denied]",
+    "[1798066634.703] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /bin/wget(229) -> [bridge]:38473 [policy:stage engine:opa]",
+    "[1798066634.821] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /bin/wget(236) -> [bridge]:38473 [policy:stage engine:opa]",
+    "[1798066634.940] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /bin/wget(243) -> [bridge]:38473 [policy:stage engine:opa]",
+    "[1798066635.750] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /bin/wget(250) -> [bridge]:38473 [policy:stage engine:opa]",
+    "[1798066636.173] [sandbox] [OCSF ] [ocsf] NET:OPEN [MED] DENIED /bin/wget(257) -> [bridge]:38474 [policy:- engine:opa] [reason:transparent_tcp_policy_denied]",
+    "[1798066636.970] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /bin/wget(264) -> [bridge]:38473 [policy:stage engine:opa]",
+    "[1798066637.085] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /bin/wget(271) -> [bridge]:38473 [policy:stage engine:opa]",
+    "[1798066637.201] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /bin/wget(278) -> [bridge]:38473 [policy:stage engine:opa]",
+    "[1798066638.009] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /bin/wget(285) -> [bridge]:38473 [policy:stage engine:opa]",
+    "[1798066638.432] [sandbox] [OCSF ] [ocsf] NET:OPEN [MED] DENIED /bin/wget(292) -> [bridge]:38474 [policy:- engine:opa] [reason:transparent_tcp_policy_denied]",
+    "[1798066639.252] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /bin/wget(299) -> [bridge]:38473 [policy:stage engine:opa]",
+    "[1798066639.373] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /bin/wget(306) -> [bridge]:38473 [policy:stage engine:opa]",
+    "[1798066639.501] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /bin/wget(313) -> [bridge]:38473 [policy:stage engine:opa]",
+    "[1798066640.315] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /bin/wget(320) -> [bridge]:38473 [policy:stage engine:opa]"
+  ]
+}

@@ -14,4 +14,6 @@ for row in profiles[1:]:
         row.update(status="Blocked",detail="Policy mismatch. Check effective policy.")
 logs=subprocess.check_output(["openshell","logs","bc-delivery","-n","150"],stderr=subprocess.STDOUT,timeout=4).decode()
 events=[re.sub(r'\b(?:\d{1,3}\.){3}\d{1,3}\b','[bridge]',line)[:220] for line in logs.splitlines() if 'NET:OPEN' in line and ('DENIED' in line or 'ALLOWED' in line)][-6:]
+from feed import append_decisions
+append_decisions(release,events)
 print(json.dumps(dict(release=release,job=release['id'],sandbox='bc-delivery',foreman='OpenClaw / '+json.loads(Path('plan.json').read_text())['model'],policy=profiles[-1]['policy'][:12],status=profiles[-1]['status'],events=events)))

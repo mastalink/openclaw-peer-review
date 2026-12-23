@@ -1,1 +1,4 @@
 evidence/* -text
+profiles/evidence/* -text
+profiles/checks/evidence/* -text
+profiles/checks/*.sh text eol=lf

@@ -2,7 +2,11 @@
 
 [Watch the narrated Jetson replay and verify the evidence](https://openclaw-peer-review.pages.dev/) · [Earlier checklist run](https://openclaw-peer-review.pages.dev/run.json)
 
-[Read the Workshop Wonders submission](https://dev.to/joe_amastalink_cfebeb1/my-holiday-agent-doesnt-trust-itself-peer-review-then-execute-54d6) · [84-second film](https://openclaw-peer-review.pages.dev/demo.mp4) · [Captions](https://openclaw-peer-review.pages.dev/captions.vtt)
+[Read the Workshop Wonders submission](https://dev.to/joe_amastalink_cfebeb1/my-holiday-agent-doesnt-trust-itself-peer-review-then-execute-54d6) · [94-second film](https://openclaw-peer-review.pages.dev/demo.mp4) · [Captions](https://openclaw-peer-review.pages.dev/captions.vtt)
+
+## What happens when the foreman gets it wrong?
+
+OpenClaw recommended a repair in a disputed test case. The BitCadence adapter held the work. [See the real model outputs, three routing cases and 30 enforcement checks](profiles/checks/README.md). Run `python3 profiles/checks/validate.py` locally or [change one byte in your browser](https://openclaw-peer-review.pages.dev/#lab).
 
 ## Three workers, one delivery route
 
