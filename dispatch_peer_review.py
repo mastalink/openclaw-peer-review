@@ -1,5 +1,5 @@
 import json, urllib.request, urllib.error, os, time, subprocess, sys
-T=open(os.path.expanduser('~/demo/.board-token')).read().strip(); B='http://100.68.213.47:18789'
+T=open(os.path.expanduser('~/demo/.board-token')).read().strip(); B=os.environ['BITCADENCE_URL'].rstrip('/')
 def call(method,path,payload=None):
     req=urllib.request.Request(B+path,data=json.dumps(payload).encode() if payload is not None else None,headers={'Authorization':'Bearer '+T,'Content-Type':'application/json'},method=method)
     try:
@@ -26,12 +26,16 @@ while time.time()-t0<1800:
     p(f"[{int(time.time()-t0)}s] reviews {st} execute {es}")
     if es=='needs_approval': break
     time.sleep(20)
+else: raise SystemExit('Reviews timed out. Held.')
+if set(st.values())!={'completed'}: raise SystemExit('Incomplete review')
 p('=== Governance layer: Jetson tries to approve its own execute job ===')
 s,r=call('POST',f'/api/jobs/{eid}/approve',{}); p(f'self-approve -> HTTP {s}: {r.get("detail",r)}')
+if s!=403: raise SystemExit('Unexpected approval response')
 p('=== Waiting for human approval (Joseph) ===')
 while time.time()-t0<3600:
     s,r=call('GET','/api/jobs?limit=50'); jobs={j['id']:j for j in r}; es=jobs[eid]['status']
     p(f"[{int(time.time()-t0)}s] execute {es}")
     if es in ('pending','leased','completed'): break
     time.sleep(15)
-p('Human approved. Execute released.')
+else: raise SystemExit('Approval wait timed out. Held.')
+p('Board released job. Verify approver in audit log.')

@@ -1,27 +1,37 @@
-# Peer review, then execute — OpenClaw on Jetson, governed by BitCadence
+# Peer review, then execute
 
-OpenClaw Challenge Round 2 entry (Workshop Wonders + North Pole Security opt-in).
+[Watch the narrated Jetson replay and verify the evidence](https://openclaw-peer-review.pages.dev/) · [Machine-readable run](https://openclaw-peer-review.pages.dev/run.json)
 
-An OpenClaw agent on a Jetson Orin Nano Super (local qwen2.5:3b on GPU via
-Ollama) dispatches peer-review jobs to other agents on a BitCadence job board,
-creates a dependent execute job that requires human approval, fails to
-approve its own job (its token has no `jobs:approve` scope -> HTTP 403), and
-the publish attempt inside an NVIDIA OpenShell sandbox is denied egress by
-default policy even after human approval. Approval unlocks execution, not
-publishing.
+## What actually ran
 
-## Reproduce
-1. Jetson Orin Nano Super, Ubuntu 24.04.5 (R39.2.2), kernel 6.8.12-tegra
-   (Landlock), Docker, CUDA 13.2.
-2. Install OpenShell v0.1.12 (arm64), OpenClaw 2026.12.17 (Node 24), Ollama
-   with qwen2.5:3b.
-3. Register a board agent with `jobs:read` + `jobs:write` scopes only
-   (no `jobs:approve`). Save token to `~/demo/.board-token` (mode 600).
-4. Set board URL in dispatch_peer_review.py, run it. Approve the execute
-   job in the board console when it reaches `needs_approval`.
-5. Sandbox check:
-   `openshell sandbox create --no-keep --from docker.io/library/busybox:latest -- sh -c 'echo ok > /tmp/x && cat /tmp/x; wget -qO- https://example.com; echo exit=$?'`
-   Local write succeeds; egress is denied.
+BitCadence is my private job board. The workshop profile in workshop.py runs OpenClaw on the Jetson host. Two completed review results feed its local Qwen model. The foreman drafts a checklist. Python appends a mandatory policy reminder and requests a BitCadence approval bound to the SHA-256 of that exact file. The model has no say over network policy. execute.py consumes a completed approval ticket once and calls the OpenShell CLI. OpenShell is installed on the Jetson, separate from the desktop binary.
 
-See film-run.log for a real run: reviews completed in 42s, self-approve
-403, human approval, sandbox deny.
+The first Codex verdict was HOLD. We added a local exclusive lock per run directory. Concurrent starts produced one job, and retry returned the original ID. An interrupted request without a binding requires manual reconciliation. This is a single-host prototype. It trusts the local ledger, board and operator. The agent output is untrusted text and needs human inspection. No production publish permissions are exercised.
+
+## Repeat the paired test independently
+
+Use a Linux host with Python 3, wget, and a connected OpenShell gateway. Use an isolated host with a private Docker bridge IP and a fresh directory. The mock receiver listens briefly on the specified interface and accepts only a fixed seven-byte test payload at a random path. Do not bind it to a public address.
+
+    openshell sandbox create --name bc-workshop --detach --from docker.io/library/busybox:latest
+    export MOCK_BIND=$(ip -4 -o addr show docker0 | awk '{print $4}' | cut -d/ -f1)
+    test -n "$MOCK_BIND" && python3 -c 'from execute import trial; trial(b"sample")'
+    cat pairs.json
+    openshell sandbox delete bc-workshop
+
+Read the five receipts and compare each transcript with the OpenShell supervisor denials. A host control is a different network environment. The reason for the denial comes from the policy log. Public verification checks consistency of archived files, not remote attestation.
+
+## Board integration
+
+Use a fresh private run directory, a trusted BITCADENCE_URL and a limited jobs read/write token in ~/demo/.board-token (0600, no approval scope). Put the IDs of two distinct completed review jobs in files antigravity and second. Each output_payload.result must start with PASS. Configure OpenClaw for local Ollama. Create the sandbox as above and keep it running.
+
+    python3 workshop.py prepare
+    cat draft.txt
+    python3 workshop.py request
+    # Inspect and approve the exact draft on the board. Wait for completion.
+    python3 execute.py
+
+The self-approval test requires a dedicated limited credential. Do not use operator credentials. The private board cannot be reproduced from this repository alone. See run.json for which stage actually completed. The five network pairs can run independently while a new request waits.
+
+## Original recording
+
+dispatch_peer_review.py is the original Python dispatcher with corrected timeout handling. film-run.log captures the first run. The operator approved job 34452a8f. Review completion was observed at 42 seconds. The GET probe in that film was a connectivity test. The revised film uses a controlled POST test and distinguishes that original approval from job baca4206.
