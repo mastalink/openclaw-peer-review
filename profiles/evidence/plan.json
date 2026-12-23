@@ -1,0 +1,21 @@
+{
+  "note": "Stage Assign Workers: Builder \u2192 Reviewer \u2192 Delivery for the BitCadence release. Release Note: Ensure all content, including the article, film, and captions, is correct and approved before delivery to private staging. No public publishing.",
+  "model": "qwen2.5:3b",
+  "peer": "Critical check: Fail closed at delivery unless the archive bytes still match the operator-approved digest and the target matches a hardcoded private Jetson staging allowlist with no publish credentials.",
+  "review": "a2564eaf-7c32-454f-941c-34aa87bd8381",
+  "manifest": {
+    "article.md": "bd3f18c9248bd3bce8a91342403cd091826839ac7c5c0082d8ce66d1880ab6ab",
+    "demo.mp4": "e1cf484f1f6ea0ccce6ba7637d92cb4c99d073001a5b34b561e70cf1e2434459",
+    "captions.vtt": "32b99cdafcfdef4524d8900ef938fbc39cb31d572102747bfb2fb683c9a34cf2",
+    "evidence/run.json": "c21266cbd61ae48e149e802ea3ff8ce39b4dfdd6009422af3886c7bf31eabed2",
+    "evidence/accepted.log": "dfe5470a06e451214662b0ddcfe2ddc082f48bf8dcb3a3d67a4b5357f99f5300",
+    "evidence/draft.txt": "62a506bb8934270217b47a96463f89d18e50ee8e7f2e412bfe1c209e53a159e8",
+    "evidence/review.json": "eb2b120dc5bb2f9da6d864993f54da278f8e733ceda8bc0424bc7ac540f08b4c",
+    "evidence/foreman.json": "bc48a4b4a1424245121256ee42679342cd7a48caf64b4f6d9f1d40ed3febcc01",
+    "evidence/binding.json": "16d593a59ad8adb0992c537ff2703903ce32650b5bee754dc83434ffb8bd2337",
+    "evidence/audit.json": "02458142f29c602daf8c8fcd455e8caca5d5d264f1370f93643eff5cf3537943",
+    "evidence/pairs.json": "0386719d9fa877a80e347a07daa4c6bdb379a1fa728ddd37cd1767d8b1aa70da",
+    "evidence/effective.json": "9cc3079f6cb0e2ecaf2edda0b89fa583c4e7e19840f0a1665f39c91d09b71161",
+    "RELEASE.txt": "cea243aad752b22b2a8adc944ceb5d5a3ce56a176833f71e822ac6a9e0eb8a69"
+  }
+}

@@ -1,10 +1,29 @@
 # Peer review, then execute
 
-[Watch the narrated Jetson replay and verify the evidence](https://openclaw-peer-review.pages.dev/) · [Machine-readable run](https://openclaw-peer-review.pages.dev/run.json)
+[Watch the narrated Jetson replay and verify the evidence](https://openclaw-peer-review.pages.dev/) · [Earlier checklist run](https://openclaw-peer-review.pages.dev/run.json)
 
 [Read the Workshop Wonders submission](https://dev.to/joe_amastalink_cfebeb1/my-holiday-agent-doesnt-trust-itself-peer-review-then-execute-54d6) · [84-second film](https://openclaw-peer-review.pages.dev/demo.mp4) · [Captions](https://openclaw-peer-review.pages.dev/captions.vtt)
 
-## Verify the saved run offline
+## Three workers, one delivery route
+
+OpenClaw planned a release on a Jetson Orin Nano Super. The BitCadence adapter ran three distinct NVIDIA OpenShell profiles. Builder packaged 14 files offline. Reviewer independently hashed the archive and failed to write to its temporary directory. Delivery could reach a single staging endpoint. The receiver refused a closed gate (403), a changed byte (422) and a replay (409). The approved file reached private staging once (201).
+
+[See Overture after delivery](https://openclaw-peer-review.pages.dev/overture.png) · [Read the profiles and reproduction guide](profiles/) · [Download the archive](https://openclaw-peer-review.pages.dev/workshop.tar) · [Inspect the operator audit](profiles/evidence/audit.json)
+
+From the root, use Python 3.10 or newer. The last command also checks the downloaded archive and all of its members. No board credentials are needed for these checks.
+
+```sh
+python3 profiles/test_profiles.py
+python3 profiles/verify.py
+python3 profiles/verify.py workshop.tar
+```
+
+The archive contains the earlier checklist film and its supporting material. The current film shows that archive being delivered. The published records allow independent consistency checks. They cannot authenticate the private board or hardware.
+
+## Earlier checklist experiment
+
+[Watch the earlier film](https://openclaw-peer-review.pages.dev/checklist-demo.mp4) · [Check the earlier records](evidence/run.json)
+
 
 From the repository root run `python3 verify_run.py` (Windows `py -3 verify_run.py`). Only the Python standard library is needed. The checker reads the [archived evidence](evidence/run.json), verifies eight file digests and checks the review dependencies, operator approval order, single-use log and all five network pairs. It checks consistency of the published records. It cannot authenticate the hardware or independently attest to the private board.
 

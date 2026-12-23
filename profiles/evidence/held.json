@@ -1,0 +1,41 @@
+{
+  "id": "0c34c55f-0078-4606-898e-5a650f04483c",
+  "sha256": "1a520a8902e4b71228a40fff082983062499dacd08e6d1a95028e1fd9a8f6ce5",
+  "artifact": "workshop.tar",
+  "profiles": [
+    {
+      "role": "Foreman",
+      "sandbox": "Jetson host",
+      "policy": "OpenClaw",
+      "status": "Complete",
+      "detail": "Build, review, then stage privately"
+    },
+    {
+      "role": "Builder",
+      "sandbox": "bc-build",
+      "policy": "cb3bfdd50202cb9423e449f30c701ee739f67c50c6a881d6047bdfbc390f1952",
+      "status": "Complete",
+      "detail": "14 files packed \u2022 outside write denied"
+    },
+    {
+      "role": "Reviewer",
+      "sandbox": "bc-review",
+      "policy": "aeae8aaf032db858c19a36b2cf9a500ef9b8d7aebcbd5e889f07a95f4bbd6b0e",
+      "status": "Verified",
+      "detail": "SHA-256 matched \u2022 write denied"
+    },
+    {
+      "role": "Delivery",
+      "sandbox": "bc-delivery",
+      "policy": "37118d7c467501663cded6299c0a46756c1dc9033aedca720b1eeafc36b1407b",
+      "status": "Held",
+      "detail": "Awaiting approval for 1a520a8902e4"
+    }
+  ],
+  "events": [
+    "22:28:41 UTC   Foreman   Build, review, then stage privately",
+    "22:28:42 UTC   Builder   14 files packed \u2022 outside write denied",
+    "22:28:42 UTC   Reviewer   SHA-256 matched \u2022 write denied",
+    "22:28:43 UTC   Delivery   Awaiting approval for 1a520a8902e4"
+  ]
+}

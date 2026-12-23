@@ -1,0 +1,15 @@
+version: 1
+filesystem_policy:
+  include_workdir: false
+  read_only: [/bin, /usr, /lib, /proc, /dev/urandom, /etc, /var/log, /sandbox]
+  read_write: [/dev/null, /tmp]
+landlock:
+  compatibility: hard_requirement
+network_policies:
+  stage:
+    name: stage
+    endpoints:
+      - host: STAGING_IP
+        port: 38473
+    binaries:
+      - path: /bin/wget
