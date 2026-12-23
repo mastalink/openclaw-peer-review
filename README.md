@@ -2,6 +2,12 @@
 
 [Watch the narrated Jetson replay and verify the evidence](https://openclaw-peer-review.pages.dev/) · [Machine-readable run](https://openclaw-peer-review.pages.dev/run.json)
 
+## Operator approval and verified execution
+
+[Job baca4206](https://openclaw-peer-review.pages.dev/run.json) completed on December 23. The [board audit](https://openclaw-peer-review.pages.dev/audit.json) records operator approval at 22:05:58 UTC and worker completion at 22:07:46 UTC. The [Jetson log](https://openclaw-peer-review.pages.dev/accepted.log) shows the modified copy refused, the approved draft consumed once, and the replay refused.
+
+The [five paired tests](https://openclaw-peer-review.pages.dev/pairs.json) used the approved checklist for local file checks and the fixed word `holiday` for HTTP. The host delivered five requests. OpenShell denied all five sandbox requests. All ten file digests matched the approval. The uncut terminal recording is an earlier independent rehearsal with a sample file.
+
 ## What actually ran
 
 BitCadence is my private job board. The workshop profile in workshop.py runs OpenClaw on the Jetson host. Two completed review results feed its local Qwen model. The foreman drafts a checklist. Python appends a mandatory policy reminder and requests a BitCadence approval bound to the SHA-256 of that exact file. The model has no say over network policy. execute.py consumes a completed approval ticket once and calls the OpenShell CLI. OpenShell is installed on the Jetson, separate from the desktop binary.
