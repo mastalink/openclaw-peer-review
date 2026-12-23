@@ -1,0 +1,32 @@
+=== Peer review, then execute. OpenClaw on Jetson, governed by BitCadence ===
+Linux localhost.localdomain 6.8.12-1029-tegra #1 SMP PREEMPT Thu Nov 12 22:18:33 PST 2026 aarch64 aarch64 aarch64 GNU/Linux
+BitCadence board health: {'status': 'ok'}
+Dispatched review -> antigravity: job 9483fbf7 status pending
+Dispatched review -> codex: job 0b77c818 status pending
+Execute job 34452a8f status waiting (waiting on reviews, approval required)
+[1s] reviews {'antigravity': 'pending', 'codex': 'pending'} execute waiting
+[22s] reviews {'antigravity': 'completed', 'codex': 'leased'} execute waiting
+[42s] reviews {'antigravity': 'completed', 'codex': 'completed'} execute needs_approval
+=== Governance layer: Jetson tries to approve its own execute job ===
+self-approve -> HTTP 403: Token lacks required scope(s): jobs:approve. Re-register the agent with --scope, or use an admin token.
+=== Waiting for human approval (Joseph) ===
+[43s] execute needs_approval
+[58s] execute needs_approval
+[74s] execute pending
+Human approved. Execute released.
+=== Containment layer: OpenShell sandbox ===
+
+Created sandbox: exec-film
+
+  [0.0s] Requesting compute...
+[0.0s] Sandbox allocated
+[0.0s] Pulling image docker.io/library/busybox:latest
+[0.1s] Image already present
+[0.3s] Starting sandbox Container created
+bundle-manifest
+LOCAL_WRITE_OK
+egress_exit=1
+wget: can't connect to remote host (198.18.0.2): Permission denied
+✓ Sandbox exec-film deletion accepted; cleanup is pending
+be77c361e250c8db35f6a48cbb1f765f7f3a0a52ed6d28a772899e85c4c76074  /home/mastalink/demo/bundle/manifest.txt
+=== Done: reviewed, human-approved, contained. Nothing published. ===
