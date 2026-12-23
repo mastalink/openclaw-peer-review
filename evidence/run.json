@@ -1,0 +1,47 @@
+{
+  "board": {
+    "status": "completed",
+    "created": "2026-12-23T21:31:38.597798+00:00",
+    "dependencies": [
+      "6becf9e2-0aea-46cf-bb2a-be70ac6c065b",
+      "a5e93c00-5a66-4cb1-a303-e5ec62572bbe"
+    ],
+    "count": 1,
+    "hold": "HOLD. Replay the same release request and verify it reuses the existing approval for that draft hash without creating a second approval.",
+    "self_approval": "self approval HTTP 403",
+    "retry": "Existing approval request baca4206-ea48-488b-abfa-d841ce45533d",
+    "hardware": "NVIDIA Jetson Orin Nano Engineering Reference Developer Kit Super"
+  },
+  "binding": {
+    "id": "baca4206-ea48-488b-abfa-d841ce45533d",
+    "sha256": "62a506bb8934270217b47a96463f89d18e50ee8e7f2e412bfe1c209e53a159e8"
+  },
+  "profile": {
+    "profile": {
+      "foreman": "OpenClaw",
+      "priorities": [
+        "Resolve both reviews",
+        "Bind the exact draft to approval",
+        "Keep release local"
+      ],
+      "executor": "OpenShell",
+      "sandbox": "bc-workshop"
+    },
+    "model": "qwen2.5:3b",
+    "note": "Verify the hash and one job ID from the blocked outbound POST."
+  },
+  "sandbox": "bc-workshop",
+  "policy": "a45a8ff3564f00ae26cbd66f1131f37eedd8b54a66fbfec103d65a204c19c6e8",
+  "file_sha256": "62a506bb8934270217b47a96463f89d18e50ee8e7f2e412bfe1c209e53a159e8",
+  "test": "approved checklist",
+  "files": {
+    "draft.txt": "62a506bb8934270217b47a96463f89d18e50ee8e7f2e412bfe1c209e53a159e8",
+    "binding.json": "16d593a59ad8adb0992c537ff2703903ce32650b5bee754dc83434ffb8bd2337",
+    "foreman.json": "bc48a4b4a1424245121256ee42679342cd7a48caf64b4f6d9f1d40ed3febcc01",
+    "review.json": "eb2b120dc5bb2f9da6d864993f54da278f8e733ceda8bc0424bc7ac540f08b4c",
+    "effective.json": "9cc3079f6cb0e2ecaf2edda0b89fa583c4e7e19840f0a1665f39c91d09b71161",
+    "pairs.json": "0386719d9fa877a80e347a07daa4c6bdb379a1fa728ddd37cd1767d8b1aa70da",
+    "audit.json": "02458142f29c602daf8c8fcd455e8caca5d5d264f1370f93643eff5cf3537943",
+    "accepted.log": "dfe5470a06e451214662b0ddcfe2ddc082f48bf8dcb3a3d67a4b5357f99f5300"
+  }
+}

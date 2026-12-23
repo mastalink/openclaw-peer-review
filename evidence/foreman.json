@@ -1,0 +1,14 @@
+{
+  "profile": {
+    "foreman": "OpenClaw",
+    "priorities": [
+      "Resolve both reviews",
+      "Bind the exact draft to approval",
+      "Keep release local"
+    ],
+    "executor": "OpenShell",
+    "sandbox": "bc-workshop"
+  },
+  "model": "qwen2.5:3b",
+  "note": "Verify the hash and one job ID from the blocked outbound POST."
+}

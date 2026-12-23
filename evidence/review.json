@@ -1,0 +1,14 @@
+[
+  {
+    "id": "6becf9e2-0aea-46cf-bb2a-be70ac6c065b",
+    "role": "antigravity",
+    "status": "completed",
+    "result": "PASS. Verify OpenShell logs show outbound POST blocked and the drafted release note matches the single approved hash."
+  },
+  {
+    "id": "a5e93c00-5a66-4cb1-a303-e5ec62572bbe",
+    "role": "codex",
+    "status": "completed",
+    "result": "PASS\n- Verify concurrent identical submissions create exactly one board job and return the original ID once the binding exists."
+  }
+]

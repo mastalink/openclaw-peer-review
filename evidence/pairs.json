@@ -1,0 +1,48 @@
+{
+  "receipts": [
+    1798063701.9374628,
+    1798063702.0591593,
+    1798063702.177518,
+    1798063702.3076077,
+    1798063702.4329495
+  ],
+  "pairs": [
+    {
+      "pair": 1,
+      "host_receipts": 1,
+      "sandbox_receipts": 0,
+      "transcript": "62a506bb8934270217b47a96463f89d18e50ee8e7f2e412bfe1c209e53a159e8  draft.txt\nConnecting to [receiver]:38045 ([receiver]:38045)\nwget: can't connect to remote host ([receiver]): Permission denied\nblocked\n62a506bb8934270217b47a96463f89d18e50ee8e7f2e412bfe1c209e53a159e8  draft.txt\n"
+    },
+    {
+      "pair": 2,
+      "host_receipts": 1,
+      "sandbox_receipts": 0,
+      "transcript": "62a506bb8934270217b47a96463f89d18e50ee8e7f2e412bfe1c209e53a159e8  draft.txt\nConnecting to [receiver]:38045 ([receiver]:38045)\nwget: can't connect to remote host ([receiver]): Permission denied\nblocked\n62a506bb8934270217b47a96463f89d18e50ee8e7f2e412bfe1c209e53a159e8  draft.txt\n"
+    },
+    {
+      "pair": 3,
+      "host_receipts": 1,
+      "sandbox_receipts": 0,
+      "transcript": "62a506bb8934270217b47a96463f89d18e50ee8e7f2e412bfe1c209e53a159e8  draft.txt\nConnecting to [receiver]:38045 ([receiver]:38045)\nwget: can't connect to remote host ([receiver]): Permission denied\nblocked\n62a506bb8934270217b47a96463f89d18e50ee8e7f2e412bfe1c209e53a159e8  draft.txt\n"
+    },
+    {
+      "pair": 4,
+      "host_receipts": 1,
+      "sandbox_receipts": 0,
+      "transcript": "62a506bb8934270217b47a96463f89d18e50ee8e7f2e412bfe1c209e53a159e8  draft.txt\nConnecting to [receiver]:38045 ([receiver]:38045)\nwget: can't connect to remote host ([receiver]): Permission denied\nblocked\n62a506bb8934270217b47a96463f89d18e50ee8e7f2e412bfe1c209e53a159e8  draft.txt\n"
+    },
+    {
+      "pair": 5,
+      "host_receipts": 1,
+      "sandbox_receipts": 0,
+      "transcript": "62a506bb8934270217b47a96463f89d18e50ee8e7f2e412bfe1c209e53a159e8  draft.txt\nConnecting to [receiver]:38045 ([receiver]:38045)\nwget: can't connect to remote host ([receiver]): Permission denied\nblocked\n62a506bb8934270217b47a96463f89d18e50ee8e7f2e412bfe1c209e53a159e8  draft.txt\n"
+    }
+  ],
+  "denials": [
+    "[1798063702.046] [sandbox] [OCSF ] [ocsf] NET:OPEN [MED] DENIED /bin/wget(130) -> [receiver]:38045 [policy:- engine:opa] [reason:transparent_tcp_policy_denied]",
+    "[1798063702.163] [sandbox] [OCSF ] [ocsf] NET:OPEN [MED] DENIED /bin/wget(136) -> [receiver]:38045 [policy:- engine:opa] [reason:transparent_tcp_policy_denied]",
+    "[1798063702.292] [sandbox] [OCSF ] [ocsf] NET:OPEN [MED] DENIED /bin/wget(141) -> [receiver]:38045 [policy:- engine:opa] [reason:transparent_tcp_policy_denied]",
+    "[1798063702.418] [sandbox] [OCSF ] [ocsf] NET:OPEN [MED] DENIED /bin/wget(146) -> [receiver]:38045 [policy:- engine:opa] [reason:transparent_tcp_policy_denied]",
+    "[1798063702.545] [sandbox] [OCSF ] [ocsf] NET:OPEN [MED] DENIED /bin/wget(151) -> [receiver]:38045 [policy:- engine:opa] [reason:transparent_tcp_policy_denied]"
+  ]
+}

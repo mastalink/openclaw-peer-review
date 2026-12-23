@@ -2,6 +2,14 @@
 
 [Watch the narrated Jetson replay and verify the evidence](https://openclaw-peer-review.pages.dev/) · [Machine-readable run](https://openclaw-peer-review.pages.dev/run.json)
 
+[Read the Workshop Wonders submission](https://dev.to/joe_amastalink_cfebeb1/my-holiday-agent-doesnt-trust-itself-peer-review-then-execute-54d6) · [84-second film](https://openclaw-peer-review.pages.dev/demo.mp4) · [Captions](https://openclaw-peer-review.pages.dev/captions.vtt)
+
+## Verify the saved run offline
+
+From the repository root run `python3 verify_run.py` (Windows `py -3 verify_run.py`). Only the Python standard library is needed. The checker reads the [archived evidence](evidence/run.json), verifies eight file digests and checks the review dependencies, operator approval order, single-use log and all five network pairs. It checks consistency of the published records. It cannot authenticate the hardware or independently attest to the private board.
+
+At **0:41** the film shows the actual operator approval. At **0:51** the host control starts. At **1:00** the sandbox results appear. The terminal player below the film is a separate rehearsal.
+
 ## Operator approval and verified execution
 
 [Job baca4206](https://openclaw-peer-review.pages.dev/run.json) completed on December 23. The [board audit](https://openclaw-peer-review.pages.dev/audit.json) records operator approval at 22:05:58 UTC and worker completion at 22:07:46 UTC. The [Jetson log](https://openclaw-peer-review.pages.dev/accepted.log) shows the modified copy refused, the approved draft consumed once, and the replay refused.

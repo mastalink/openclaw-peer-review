@@ -1,0 +1,2 @@
+Verify the hash and one job ID from the blocked outbound POST.
+Policy check: verify OpenShell blocked the outbound POST.
