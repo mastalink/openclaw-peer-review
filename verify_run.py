@@ -2,6 +2,12 @@
 import hashlib
 import json
 from pathlib import Path
+import sys
+_repo = Path(__file__).resolve().parents[0]
+sys.path.insert(0, str(_repo))
+from evidence_lock import verify_bundle
+verify_bundle(_repo)
+
 
 root = Path(__file__).resolve().parent / "evidence"
 def check(ok, label):

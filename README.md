@@ -4,6 +4,40 @@
 
 [Read the Workshop Wonders submission](https://dev.to/joe_amastalink_cfebeb1/my-holiday-agent-doesnt-trust-itself-peer-review-then-execute-54d6) · [94-second film](https://openclaw-peer-review.pages.dev/demo.mp4) · [Captions](https://openclaw-peer-review.pages.dev/captions.vtt)
 
+## Who can move a release?
+
+```mermaid
+flowchart TD
+    A[Two BitCadence peer jobs] -->|Findings| B[OpenClaw on Jetson]
+    B -->|Recommendation| C{Adapter checks prerequisites}
+    C -->|Dispute| H[Hold for review]
+    C -->|Fixed repair| D[OpenShell Builder]
+    D --> E[Read-only OpenShell Reviewer]
+    E -->|Digest| F[BitCadence approval request]
+    C -->|Ready| F
+    F -->|Human approves exact bytes| G[OpenShell Delivery]
+    G -->|One permitted endpoint| R[Private receiver checks grant and bytes]
+    F -.-> O[Overture read-only monitor]
+    R -.-> O
+```
+
+The diagram shows the available paths. The routing trials never granted approval. The original archive had its own human approval.
+
+## Follow a patch through Overture
+
+[Compare the desktop captures](https://openclaw-peer-review.pages.dev/#peers) · [Read the worker findings](coordination/) · [Inspect all 20 predictions](evaluation/)
+
+Two BitCadence reviewers stopped a weak evidence checker. The new verifier pins 28 records from [the prior public revision](https://github.com/mastalink/openclaw-peer-review/tree/7d5c8f6398da39530dc00d7ff49830d320bf1471). It catches rewritten audit hashes, consistently replaced package digests and changes to the lock file itself. For a downloaded bundle use an independently trusted checker against a static copy with `python3 -I /trusted/evidence_lock.py /path/to/bundle`. Run the tests below only in a trusted checkout. The check compares published bytes and cannot certify the original hardware.
+
+In a separate withheld-answer exercise, OpenClaw matched **14 of 20** author-labeled reviews. A request asks a human to decide. It never grants approval. Those decisions are separate from the 30 enforcement checks.
+
+```sh
+python3 -I evidence_lock.py .
+python3 test_evidence.py
+python3 evaluation/score.py
+python3 coordination/verify.py
+```
+
 ## What happens when the foreman gets it wrong?
 
 OpenClaw recommended a repair in a disputed test case. The BitCadence adapter held the work. [See the real model outputs, three routing cases and 30 enforcement checks](profiles/checks/README.md). Run `python3 profiles/checks/validate.py` locally or [change one byte in your browser](https://openclaw-peer-review.pages.dev/#lab).

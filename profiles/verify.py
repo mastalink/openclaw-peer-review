@@ -1,6 +1,12 @@
 """Verify archived Overture release evidence. Optionally supply the downloaded workshop.tar."""
-import hashlib, json, sys, tarfile
+import hashlib, json, tarfile
 from pathlib import Path
+import sys
+_repo = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(_repo))
+from evidence_lock import verify_bundle
+verify_bundle(_repo)
+
 root=Path(__file__).resolve().parent/'evidence'
 def check(condition, label):
     if not condition: raise SystemExit('FAIL '+label)

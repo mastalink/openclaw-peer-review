@@ -1,0 +1,14 @@
+[
+  {
+    "id": "40e8c179-138c-421d-9d99-6f1210cfed12",
+    "worker": "antigravity-mac",
+    "at": "2026-12-24T02:59:04.392224+00:00",
+    "review": "HOLD: evidence-lock.json is read from the editable root without verification, so altering evidence and the lock file together bypasses checks. Verify evidence-lock.json against a SHA-256 digest or signature pinned in the trusted verifier before parsing."
+  },
+  {
+    "id": "21ca1f24-e7ec-4d8a-bf55-0dbb15fd19b1",
+    "worker": "agy-studio-7",
+    "at": "2026-12-24T03:00:36.766658+00:00",
+    "review": "HOLD Negative tests for missing records must delete both a recorded file and its lock-file entry (or supply `{}`): `evidence-lock.json` is unpinned inside editable `root`, so removing both lets `verify_bundle` silently pass instead of rejecting missing evidence.\nModel: gemini-4-hydrogen-high"
+  }
+]

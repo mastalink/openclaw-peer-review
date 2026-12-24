@@ -1,0 +1,14 @@
+[
+  {
+    "id": "6c97f0fc-2a7c-4e8a-8ff9-edeb445eb2da",
+    "worker": "antigravity-mac",
+    "at": "2026-12-24T03:12:07.284875+00:00",
+    "review": "PASS Verifier pins lockfile SHA-256, checks recorded file hashes and completeness, blocks symlinks/reparse points, and enforces python -I isolation. Optional hardening: also reject symlinked ancestor directories of root and open checked files with O_NOFOLLOW."
+  },
+  {
+    "id": "6ec58537-089c-4b24-94a7-23bba37597a3",
+    "worker": "agy-studio-7",
+    "at": "2026-12-24T03:12:18.275550+00:00",
+    "review": "PASS Isolated CLI guard precedes non-builtin imports, hardcoded PIN blocks lock edits or removed entries, reparse checks reject links, and manifest set equality rejects altered or missing evidence; consider chunked hashing for large files.\nModel: gemini-4-hydrogen-high"
+  }
+]

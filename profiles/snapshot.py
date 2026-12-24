@@ -3,7 +3,9 @@ from pathlib import Path
 import json
 import subprocess
 import re
-release=json.loads(Path("release.json").read_text())
+coord=Path("checks/coord/screen.json")
+review=coord.is_file() and Path("checks/coord/display").is_file()
+release=json.loads((coord if review else Path("release.json")).read_text())
 profiles=release["profiles"]
 for row in profiles[1:]:
     sandbox=row["sandbox"]
@@ -15,5 +17,5 @@ for row in profiles[1:]:
 logs=subprocess.check_output(["openshell","logs","bc-delivery","-n","150"],stderr=subprocess.STDOUT,timeout=4).decode()
 events=[re.sub(r'\b(?:\d{1,3}\.){3}\d{1,3}\b','[bridge]',line)[:220] for line in logs.splitlines() if 'NET:OPEN' in line and ('DENIED' in line or 'ALLOWED' in line)][-6:]
 from feed import append_decisions
-append_decisions(release,events)
+if not review:append_decisions(release,events)
 print(json.dumps(dict(release=release,job=release['id'],sandbox='bc-delivery',foreman='OpenClaw / '+json.loads(Path('plan.json').read_text())['model'],policy=profiles[-1]['policy'][:12],status=profiles[-1]['status'],events=events)))

@@ -2,3 +2,7 @@ evidence/* -text
 profiles/evidence/* -text
 profiles/checks/evidence/* -text
 profiles/checks/*.sh text eol=lf
+evidence-lock.json -text
+evaluation/* -text
+coordination/* -text
+evidence_lock.py -text

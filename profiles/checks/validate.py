@@ -1,6 +1,12 @@
 """Offline consistency checks for the Jetson exercise. No board access required."""
 from pathlib import Path
-import json,statistics,sys,hashlib
+import sys
+_repo = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(_repo))
+from evidence_lock import verify_bundle
+verify_bundle(_repo)
+
+import json,statistics,hashlib
 def check(test,name):
  if not test:raise SystemExit('FAIL '+name)
 def verify(base):

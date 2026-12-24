@@ -1,0 +1,14 @@
+[
+  {
+    "id": "4195082e-9601-4668-ae66-1bdf1bc0ca42",
+    "worker": "antigravity-mac",
+    "at": "2026-12-24T03:08:39.338999+00:00",
+    "review": "HOLD Pass an explicit CLI release path instead of Path(__file__).resolve().parent and invoke with python -I: a separately pinned verifier targets its own directory, while running inside an untrusted bundle lets sys.path[0] shadow hashlib, json, or pathlib."
+  },
+  {
+    "id": "e2812aa5-b465-47c4-abd6-7a24638b8767",
+    "worker": "agy-studio-7",
+    "at": "2026-12-24T03:08:56.565586+00:00",
+    "review": "PASS Removing a record and its lock entry fails the pinned `PIN` SHA-256 check (`changed lock`), while removing only the record fails `found == set(manifest)`. Finding: accept a target `root` CLI argument in `__main__` instead of `Path(__file__).resolve().parent`.\nModel: gemini-4-hydrogen-high"
+  }
+]
