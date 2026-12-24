@@ -4,6 +4,10 @@
 
 [Read the Workshop Wonders submission](https://dev.to/joe_amastalink_cfebeb1/my-holiday-agent-doesnt-trust-itself-peer-review-then-execute-54d6) · [94-second film](https://openclaw-peer-review.pages.dev/demo.mp4) · [Captions](https://openclaw-peer-review.pages.dev/captions.vtt)
 
+## Same release steps, with and without OpenShell
+
+**Ten out-of-scope requests reached private test listeners in Docker. Zero reached them with OpenShell.** Both configurations staged all five approved fixtures. The receiver rejected unauthorized files in both. [Inspect the five pairs](https://openclaw-peer-review.pages.dev/#paired) or [verify the receipts, controls and native logs](paired/).
+
 ## Who can move a release?
 
 ```mermaid

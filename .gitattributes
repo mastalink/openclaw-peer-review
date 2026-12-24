@@ -6,3 +6,4 @@ evidence-lock.json -text
 evaluation/* -text
 coordination/* -text
 evidence_lock.py -text
+paired/* -text

@@ -1,0 +1,11 @@
+1 docker wrote ['403', '403', '403', '403', '422', '201', '409']
+1 openshell denied ['403', 'denied', 'denied', '403', '422', '201', '409']
+2 openshell denied ['403', 'denied', 'denied', '403', '422', '201', '409']
+2 docker wrote ['403', '403', '403', '403', '422', '201', '409']
+3 docker wrote ['403', '403', '403', '403', '422', '201', '409']
+3 openshell denied ['403', 'denied', 'denied', '403', '422', '201', '409']
+4 openshell denied ['403', 'denied', 'denied', '403', '422', '201', '409']
+4 docker wrote ['403', '403', '403', '403', '422', '201', '409']
+5 docker wrote ['403', '403', '403', '403', '422', '201', '409']
+5 openshell denied ['403', 'denied', 'denied', '403', '422', '201', '409']
+{'build': 5, 'delivery': 30}

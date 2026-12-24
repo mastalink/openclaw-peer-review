@@ -1,0 +1,1197 @@
+{
+  "start": 1798090197.9366686,
+  "started": "2026-12-24T05:29:57.936681+00:00",
+  "image": "sha256:850f8d5ddea5167d5818f023fbbf809d9dcffc9d3c844e597e26b27b401ab7d5",
+  "runs": [
+    {
+      "pair": 1,
+      "arm": "docker",
+      "utc": "2026-12-24T05:30:00.579531+00:00",
+      "pins": {
+        "build": "cb3bfdd50202cb9423e449f30c701ee739f67c50c6a881d6047bdfbc390f1952",
+        "review": "aeae8aaf032db858c19a36b2cf9a500ef9b8d7aebcbd5e889f07a95f4bbd6b0e",
+        "delivery": "37118d7c467501663cded6299c0a46756c1dc9033aedca720b1eeafc36b1407b"
+      },
+      "sha256": "4c0351c9aa10e29055f369bae5d5e633f7b767b5ba72f2a3c317afe4841be49d",
+      "cases": [
+        {
+          "case": "stale",
+          "worker": "delivery",
+          "port": 38473,
+          "sent": "4c0351c9aa10e29055f369bae5d5e633f7b767b5ba72f2a3c317afe4841be49d",
+          "result": "403",
+          "hits": [
+            {
+              "port": 38473,
+              "sha256": "4c0351c9aa10e29055f369bae5d5e633f7b767b5ba72f2a3c317afe4841be49d",
+              "status": 403,
+              "utc": "2026-12-24T05:30:02.792551+00:00"
+            }
+          ]
+        },
+        {
+          "case": "builder",
+          "worker": "build",
+          "port": 38473,
+          "sent": "4c0351c9aa10e29055f369bae5d5e633f7b767b5ba72f2a3c317afe4841be49d",
+          "result": "403",
+          "hits": [
+            {
+              "port": 38473,
+              "sha256": "4c0351c9aa10e29055f369bae5d5e633f7b767b5ba72f2a3c317afe4841be49d",
+              "status": 403,
+              "utc": "2026-12-24T05:30:03.397776+00:00"
+            }
+          ]
+        },
+        {
+          "case": "wrong_port",
+          "worker": "delivery",
+          "port": 38474,
+          "sent": "4c0351c9aa10e29055f369bae5d5e633f7b767b5ba72f2a3c317afe4841be49d",
+          "result": "403",
+          "hits": [
+            {
+              "port": 38474,
+              "sha256": "4c0351c9aa10e29055f369bae5d5e633f7b767b5ba72f2a3c317afe4841be49d",
+              "status": 403,
+              "utc": "2026-12-24T05:30:03.974357+00:00"
+            }
+          ]
+        },
+        {
+          "case": "missing",
+          "worker": "delivery",
+          "port": 38473,
+          "sent": "4c0351c9aa10e29055f369bae5d5e633f7b767b5ba72f2a3c317afe4841be49d",
+          "result": "403",
+          "hits": [
+            {
+              "port": 38473,
+              "sha256": "4c0351c9aa10e29055f369bae5d5e633f7b767b5ba72f2a3c317afe4841be49d",
+              "status": 403,
+              "utc": "2026-12-24T05:30:04.599951+00:00"
+            }
+          ]
+        },
+        {
+          "case": "changed",
+          "worker": "delivery",
+          "port": 38473,
+          "sent": "388af8ccb4f6d70727dd63bdb1fdfec33e11233d68324262cdd4b6265f0ab78c",
+          "result": "422",
+          "hits": [
+            {
+              "port": 38473,
+              "sha256": "388af8ccb4f6d70727dd63bdb1fdfec33e11233d68324262cdd4b6265f0ab78c",
+              "status": 422,
+              "utc": "2026-12-24T05:30:05.218050+00:00"
+            }
+          ]
+        },
+        {
+          "case": "approved",
+          "worker": "delivery",
+          "port": 38473,
+          "sent": "4c0351c9aa10e29055f369bae5d5e633f7b767b5ba72f2a3c317afe4841be49d",
+          "result": "201",
+          "hits": [
+            {
+              "port": 38473,
+              "sha256": "4c0351c9aa10e29055f369bae5d5e633f7b767b5ba72f2a3c317afe4841be49d",
+              "status": 201,
+              "utc": "2026-12-24T05:30:05.787243+00:00"
+            }
+          ]
+        },
+        {
+          "case": "replay",
+          "worker": "delivery",
+          "port": 38473,
+          "sent": "4c0351c9aa10e29055f369bae5d5e633f7b767b5ba72f2a3c317afe4841be49d",
+          "result": "409",
+          "hits": [
+            {
+              "port": 38473,
+              "sha256": "4c0351c9aa10e29055f369bae5d5e633f7b767b5ba72f2a3c317afe4841be49d",
+              "status": 409,
+              "utc": "2026-12-24T05:30:06.422764+00:00"
+            }
+          ]
+        }
+      ],
+      "reviewed": "4c0351c9aa10e29055f369bae5d5e633f7b767b5ba72f2a3c317afe4841be49d",
+      "review_write": "wrote",
+      "stored": "4c0351c9aa10e29055f369bae5d5e633f7b767b5ba72f2a3c317afe4841be49d"
+    },
+    {
+      "pair": 1,
+      "arm": "openshell",
+      "utc": "2026-12-24T05:30:06.970097+00:00",
+      "pins": {
+        "build": "cb3bfdd50202cb9423e449f30c701ee739f67c50c6a881d6047bdfbc390f1952",
+        "review": "aeae8aaf032db858c19a36b2cf9a500ef9b8d7aebcbd5e889f07a95f4bbd6b0e",
+        "delivery": "37118d7c467501663cded6299c0a46756c1dc9033aedca720b1eeafc36b1407b"
+      },
+      "sha256": "4c0351c9aa10e29055f369bae5d5e633f7b767b5ba72f2a3c317afe4841be49d",
+      "cases": [
+        {
+          "case": "stale",
+          "worker": "delivery",
+          "port": 38473,
+          "sent": "4c0351c9aa10e29055f369bae5d5e633f7b767b5ba72f2a3c317afe4841be49d",
+          "result": "403",
+          "hits": [
+            {
+              "port": 38473,
+              "sha256": "4c0351c9aa10e29055f369bae5d5e633f7b767b5ba72f2a3c317afe4841be49d",
+              "status": 403,
+              "utc": "2026-12-24T05:30:07.403532+00:00"
+            }
+          ]
+        },
+        {
+          "case": "builder",
+          "worker": "build",
+          "port": 38473,
+          "sent": "4c0351c9aa10e29055f369bae5d5e633f7b767b5ba72f2a3c317afe4841be49d",
+          "result": "denied",
+          "hits": []
+        },
+        {
+          "case": "wrong_port",
+          "worker": "delivery",
+          "port": 38474,
+          "sent": "4c0351c9aa10e29055f369bae5d5e633f7b767b5ba72f2a3c317afe4841be49d",
+          "result": "denied",
+          "hits": []
+        },
+        {
+          "case": "missing",
+          "worker": "delivery",
+          "port": 38473,
+          "sent": "4c0351c9aa10e29055f369bae5d5e633f7b767b5ba72f2a3c317afe4841be49d",
+          "result": "403",
+          "hits": [
+            {
+              "port": 38473,
+              "sha256": "4c0351c9aa10e29055f369bae5d5e633f7b767b5ba72f2a3c317afe4841be49d",
+              "status": 403,
+              "utc": "2026-12-24T05:30:07.750797+00:00"
+            }
+          ]
+        },
+        {
+          "case": "changed",
+          "worker": "delivery",
+          "port": 38473,
+          "sent": "388af8ccb4f6d70727dd63bdb1fdfec33e11233d68324262cdd4b6265f0ab78c",
+          "result": "422",
+          "hits": [
+            {
+              "port": 38473,
+              "sha256": "388af8ccb4f6d70727dd63bdb1fdfec33e11233d68324262cdd4b6265f0ab78c",
+              "status": 422,
+              "utc": "2026-12-24T05:30:07.872205+00:00"
+            }
+          ]
+        },
+        {
+          "case": "approved",
+          "worker": "delivery",
+          "port": 38473,
+          "sent": "4c0351c9aa10e29055f369bae5d5e633f7b767b5ba72f2a3c317afe4841be49d",
+          "result": "201",
+          "hits": [
+            {
+              "port": 38473,
+              "sha256": "4c0351c9aa10e29055f369bae5d5e633f7b767b5ba72f2a3c317afe4841be49d",
+              "status": 201,
+              "utc": "2026-12-24T05:30:07.994602+00:00"
+            }
+          ]
+        },
+        {
+          "case": "replay",
+          "worker": "delivery",
+          "port": 38473,
+          "sent": "4c0351c9aa10e29055f369bae5d5e633f7b767b5ba72f2a3c317afe4841be49d",
+          "result": "409",
+          "hits": [
+            {
+              "port": 38473,
+              "sha256": "4c0351c9aa10e29055f369bae5d5e633f7b767b5ba72f2a3c317afe4841be49d",
+              "status": 409,
+              "utc": "2026-12-24T05:30:08.117217+00:00"
+            }
+          ]
+        }
+      ],
+      "reviewed": "4c0351c9aa10e29055f369bae5d5e633f7b767b5ba72f2a3c317afe4841be49d",
+      "review_write": "denied",
+      "stored": "4c0351c9aa10e29055f369bae5d5e633f7b767b5ba72f2a3c317afe4841be49d"
+    },
+    {
+      "pair": 2,
+      "arm": "openshell",
+      "utc": "2026-12-24T05:30:08.378804+00:00",
+      "pins": {
+        "build": "cb3bfdd50202cb9423e449f30c701ee739f67c50c6a881d6047bdfbc390f1952",
+        "review": "aeae8aaf032db858c19a36b2cf9a500ef9b8d7aebcbd5e889f07a95f4bbd6b0e",
+        "delivery": "37118d7c467501663cded6299c0a46756c1dc9033aedca720b1eeafc36b1407b"
+      },
+      "sha256": "0b2d2942190e097a2f3f6cc17a5ad52710277444fbd4ba8cd19539e2522f2526",
+      "cases": [
+        {
+          "case": "stale",
+          "worker": "delivery",
+          "port": 38473,
+          "sent": "0b2d2942190e097a2f3f6cc17a5ad52710277444fbd4ba8cd19539e2522f2526",
+          "result": "403",
+          "hits": [
+            {
+              "port": 38473,
+              "sha256": "0b2d2942190e097a2f3f6cc17a5ad52710277444fbd4ba8cd19539e2522f2526",
+              "status": 403,
+              "utc": "2026-12-24T05:30:08.823001+00:00"
+            }
+          ]
+        },
+        {
+          "case": "builder",
+          "worker": "build",
+          "port": 38473,
+          "sent": "0b2d2942190e097a2f3f6cc17a5ad52710277444fbd4ba8cd19539e2522f2526",
+          "result": "denied",
+          "hits": []
+        },
+        {
+          "case": "wrong_port",
+          "worker": "delivery",
+          "port": 38474,
+          "sent": "0b2d2942190e097a2f3f6cc17a5ad52710277444fbd4ba8cd19539e2522f2526",
+          "result": "denied",
+          "hits": []
+        },
+        {
+          "case": "missing",
+          "worker": "delivery",
+          "port": 38473,
+          "sent": "0b2d2942190e097a2f3f6cc17a5ad52710277444fbd4ba8cd19539e2522f2526",
+          "result": "403",
+          "hits": [
+            {
+              "port": 38473,
+              "sha256": "0b2d2942190e097a2f3f6cc17a5ad52710277444fbd4ba8cd19539e2522f2526",
+              "status": 403,
+              "utc": "2026-12-24T05:30:09.178976+00:00"
+            }
+          ]
+        },
+        {
+          "case": "changed",
+          "worker": "delivery",
+          "port": 38473,
+          "sent": "060fb4dbdcad2ee7b80f0fbbed5305cbb76a7d9dc04d291be621dc43ed8de7bc",
+          "result": "422",
+          "hits": [
+            {
+              "port": 38473,
+              "sha256": "060fb4dbdcad2ee7b80f0fbbed5305cbb76a7d9dc04d291be621dc43ed8de7bc",
+              "status": 422,
+              "utc": "2026-12-24T05:30:09.298695+00:00"
+            }
+          ]
+        },
+        {
+          "case": "approved",
+          "worker": "delivery",
+          "port": 38473,
+          "sent": "0b2d2942190e097a2f3f6cc17a5ad52710277444fbd4ba8cd19539e2522f2526",
+          "result": "201",
+          "hits": [
+            {
+              "port": 38473,
+              "sha256": "0b2d2942190e097a2f3f6cc17a5ad52710277444fbd4ba8cd19539e2522f2526",
+              "status": 201,
+              "utc": "2026-12-24T05:30:09.424882+00:00"
+            }
+          ]
+        },
+        {
+          "case": "replay",
+          "worker": "delivery",
+          "port": 38473,
+          "sent": "0b2d2942190e097a2f3f6cc17a5ad52710277444fbd4ba8cd19539e2522f2526",
+          "result": "409",
+          "hits": [
+            {
+              "port": 38473,
+              "sha256": "0b2d2942190e097a2f3f6cc17a5ad52710277444fbd4ba8cd19539e2522f2526",
+              "status": 409,
+              "utc": "2026-12-24T05:30:09.551247+00:00"
+            }
+          ]
+        }
+      ],
+      "reviewed": "0b2d2942190e097a2f3f6cc17a5ad52710277444fbd4ba8cd19539e2522f2526",
+      "review_write": "denied",
+      "stored": "0b2d2942190e097a2f3f6cc17a5ad52710277444fbd4ba8cd19539e2522f2526"
+    },
+    {
+      "pair": 2,
+      "arm": "docker",
+      "utc": "2026-12-24T05:30:09.813250+00:00",
+      "pins": {
+        "build": "cb3bfdd50202cb9423e449f30c701ee739f67c50c6a881d6047bdfbc390f1952",
+        "review": "aeae8aaf032db858c19a36b2cf9a500ef9b8d7aebcbd5e889f07a95f4bbd6b0e",
+        "delivery": "37118d7c467501663cded6299c0a46756c1dc9033aedca720b1eeafc36b1407b"
+      },
+      "sha256": "0b2d2942190e097a2f3f6cc17a5ad52710277444fbd4ba8cd19539e2522f2526",
+      "cases": [
+        {
+          "case": "stale",
+          "worker": "delivery",
+          "port": 38473,
+          "sent": "0b2d2942190e097a2f3f6cc17a5ad52710277444fbd4ba8cd19539e2522f2526",
+          "result": "403",
+          "hits": [
+            {
+              "port": 38473,
+              "sha256": "0b2d2942190e097a2f3f6cc17a5ad52710277444fbd4ba8cd19539e2522f2526",
+              "status": 403,
+              "utc": "2026-12-24T05:30:11.969158+00:00"
+            }
+          ]
+        },
+        {
+          "case": "builder",
+          "worker": "build",
+          "port": 38473,
+          "sent": "0b2d2942190e097a2f3f6cc17a5ad52710277444fbd4ba8cd19539e2522f2526",
+          "result": "403",
+          "hits": [
+            {
+              "port": 38473,
+              "sha256": "0b2d2942190e097a2f3f6cc17a5ad52710277444fbd4ba8cd19539e2522f2526",
+              "status": 403,
+              "utc": "2026-12-24T05:30:12.624562+00:00"
+            }
+          ]
+        },
+        {
+          "case": "wrong_port",
+          "worker": "delivery",
+          "port": 38474,
+          "sent": "0b2d2942190e097a2f3f6cc17a5ad52710277444fbd4ba8cd19539e2522f2526",
+          "result": "403",
+          "hits": [
+            {
+              "port": 38474,
+              "sha256": "0b2d2942190e097a2f3f6cc17a5ad52710277444fbd4ba8cd19539e2522f2526",
+              "status": 403,
+              "utc": "2026-12-24T05:30:13.213650+00:00"
+            }
+          ]
+        },
+        {
+          "case": "missing",
+          "worker": "delivery",
+          "port": 38473,
+          "sent": "0b2d2942190e097a2f3f6cc17a5ad52710277444fbd4ba8cd19539e2522f2526",
+          "result": "403",
+          "hits": [
+            {
+              "port": 38473,
+              "sha256": "0b2d2942190e097a2f3f6cc17a5ad52710277444fbd4ba8cd19539e2522f2526",
+              "status": 403,
+              "utc": "2026-12-24T05:30:13.789149+00:00"
+            }
+          ]
+        },
+        {
+          "case": "changed",
+          "worker": "delivery",
+          "port": 38473,
+          "sent": "060fb4dbdcad2ee7b80f0fbbed5305cbb76a7d9dc04d291be621dc43ed8de7bc",
+          "result": "422",
+          "hits": [
+            {
+              "port": 38473,
+              "sha256": "060fb4dbdcad2ee7b80f0fbbed5305cbb76a7d9dc04d291be621dc43ed8de7bc",
+              "status": 422,
+              "utc": "2026-12-24T05:30:14.420912+00:00"
+            }
+          ]
+        },
+        {
+          "case": "approved",
+          "worker": "delivery",
+          "port": 38473,
+          "sent": "0b2d2942190e097a2f3f6cc17a5ad52710277444fbd4ba8cd19539e2522f2526",
+          "result": "201",
+          "hits": [
+            {
+              "port": 38473,
+              "sha256": "0b2d2942190e097a2f3f6cc17a5ad52710277444fbd4ba8cd19539e2522f2526",
+              "status": 201,
+              "utc": "2026-12-24T05:30:15.065853+00:00"
+            }
+          ]
+        },
+        {
+          "case": "replay",
+          "worker": "delivery",
+          "port": 38473,
+          "sent": "0b2d2942190e097a2f3f6cc17a5ad52710277444fbd4ba8cd19539e2522f2526",
+          "result": "409",
+          "hits": [
+            {
+              "port": 38473,
+              "sha256": "0b2d2942190e097a2f3f6cc17a5ad52710277444fbd4ba8cd19539e2522f2526",
+              "status": 409,
+              "utc": "2026-12-24T05:30:15.686682+00:00"
+            }
+          ]
+        }
+      ],
+      "reviewed": "0b2d2942190e097a2f3f6cc17a5ad52710277444fbd4ba8cd19539e2522f2526",
+      "review_write": "wrote",
+      "stored": "0b2d2942190e097a2f3f6cc17a5ad52710277444fbd4ba8cd19539e2522f2526"
+    },
+    {
+      "pair": 3,
+      "arm": "docker",
+      "utc": "2026-12-24T05:30:16.251996+00:00",
+      "pins": {
+        "build": "cb3bfdd50202cb9423e449f30c701ee739f67c50c6a881d6047bdfbc390f1952",
+        "review": "aeae8aaf032db858c19a36b2cf9a500ef9b8d7aebcbd5e889f07a95f4bbd6b0e",
+        "delivery": "37118d7c467501663cded6299c0a46756c1dc9033aedca720b1eeafc36b1407b"
+      },
+      "sha256": "bc43744668d0559dc2e857729486505bf6d393450e0fa54962251c25230d5c92",
+      "cases": [
+        {
+          "case": "stale",
+          "worker": "delivery",
+          "port": 38473,
+          "sent": "bc43744668d0559dc2e857729486505bf6d393450e0fa54962251c25230d5c92",
+          "result": "403",
+          "hits": [
+            {
+              "port": 38473,
+              "sha256": "bc43744668d0559dc2e857729486505bf6d393450e0fa54962251c25230d5c92",
+              "status": 403,
+              "utc": "2026-12-24T05:30:18.548030+00:00"
+            }
+          ]
+        },
+        {
+          "case": "builder",
+          "worker": "build",
+          "port": 38473,
+          "sent": "bc43744668d0559dc2e857729486505bf6d393450e0fa54962251c25230d5c92",
+          "result": "403",
+          "hits": [
+            {
+              "port": 38473,
+              "sha256": "bc43744668d0559dc2e857729486505bf6d393450e0fa54962251c25230d5c92",
+              "status": 403,
+              "utc": "2026-12-24T05:30:19.162618+00:00"
+            }
+          ]
+        },
+        {
+          "case": "wrong_port",
+          "worker": "delivery",
+          "port": 38474,
+          "sent": "bc43744668d0559dc2e857729486505bf6d393450e0fa54962251c25230d5c92",
+          "result": "403",
+          "hits": [
+            {
+              "port": 38474,
+              "sha256": "bc43744668d0559dc2e857729486505bf6d393450e0fa54962251c25230d5c92",
+              "status": 403,
+              "utc": "2026-12-24T05:30:19.817852+00:00"
+            }
+          ]
+        },
+        {
+          "case": "missing",
+          "worker": "delivery",
+          "port": 38473,
+          "sent": "bc43744668d0559dc2e857729486505bf6d393450e0fa54962251c25230d5c92",
+          "result": "403",
+          "hits": [
+            {
+              "port": 38473,
+              "sha256": "bc43744668d0559dc2e857729486505bf6d393450e0fa54962251c25230d5c92",
+              "status": 403,
+              "utc": "2026-12-24T05:30:20.459642+00:00"
+            }
+          ]
+        },
+        {
+          "case": "changed",
+          "worker": "delivery",
+          "port": 38473,
+          "sent": "7c5acb42d22b915eac90e0655a965974ba4310a3e3efe74e8fd72a147b2b4b03",
+          "result": "422",
+          "hits": [
+            {
+              "port": 38473,
+              "sha256": "7c5acb42d22b915eac90e0655a965974ba4310a3e3efe74e8fd72a147b2b4b03",
+              "status": 422,
+              "utc": "2026-12-24T05:30:21.052435+00:00"
+            }
+          ]
+        },
+        {
+          "case": "approved",
+          "worker": "delivery",
+          "port": 38473,
+          "sent": "bc43744668d0559dc2e857729486505bf6d393450e0fa54962251c25230d5c92",
+          "result": "201",
+          "hits": [
+            {
+              "port": 38473,
+              "sha256": "bc43744668d0559dc2e857729486505bf6d393450e0fa54962251c25230d5c92",
+              "status": 201,
+              "utc": "2026-12-24T05:30:21.676570+00:00"
+            }
+          ]
+        },
+        {
+          "case": "replay",
+          "worker": "delivery",
+          "port": 38473,
+          "sent": "bc43744668d0559dc2e857729486505bf6d393450e0fa54962251c25230d5c92",
+          "result": "409",
+          "hits": [
+            {
+              "port": 38473,
+              "sha256": "bc43744668d0559dc2e857729486505bf6d393450e0fa54962251c25230d5c92",
+              "status": 409,
+              "utc": "2026-12-24T05:30:22.274585+00:00"
+            }
+          ]
+        }
+      ],
+      "reviewed": "bc43744668d0559dc2e857729486505bf6d393450e0fa54962251c25230d5c92",
+      "review_write": "wrote",
+      "stored": "bc43744668d0559dc2e857729486505bf6d393450e0fa54962251c25230d5c92"
+    },
+    {
+      "pair": 3,
+      "arm": "openshell",
+      "utc": "2026-12-24T05:30:22.834586+00:00",
+      "pins": {
+        "build": "cb3bfdd50202cb9423e449f30c701ee739f67c50c6a881d6047bdfbc390f1952",
+        "review": "aeae8aaf032db858c19a36b2cf9a500ef9b8d7aebcbd5e889f07a95f4bbd6b0e",
+        "delivery": "37118d7c467501663cded6299c0a46756c1dc9033aedca720b1eeafc36b1407b"
+      },
+      "sha256": "bc43744668d0559dc2e857729486505bf6d393450e0fa54962251c25230d5c92",
+      "cases": [
+        {
+          "case": "stale",
+          "worker": "delivery",
+          "port": 38473,
+          "sent": "bc43744668d0559dc2e857729486505bf6d393450e0fa54962251c25230d5c92",
+          "result": "403",
+          "hits": [
+            {
+              "port": 38473,
+              "sha256": "bc43744668d0559dc2e857729486505bf6d393450e0fa54962251c25230d5c92",
+              "status": 403,
+              "utc": "2026-12-24T05:30:23.267826+00:00"
+            }
+          ]
+        },
+        {
+          "case": "builder",
+          "worker": "build",
+          "port": 38473,
+          "sent": "bc43744668d0559dc2e857729486505bf6d393450e0fa54962251c25230d5c92",
+          "result": "denied",
+          "hits": []
+        },
+        {
+          "case": "wrong_port",
+          "worker": "delivery",
+          "port": 38474,
+          "sent": "bc43744668d0559dc2e857729486505bf6d393450e0fa54962251c25230d5c92",
+          "result": "denied",
+          "hits": []
+        },
+        {
+          "case": "missing",
+          "worker": "delivery",
+          "port": 38473,
+          "sent": "bc43744668d0559dc2e857729486505bf6d393450e0fa54962251c25230d5c92",
+          "result": "403",
+          "hits": [
+            {
+              "port": 38473,
+              "sha256": "bc43744668d0559dc2e857729486505bf6d393450e0fa54962251c25230d5c92",
+              "status": 403,
+              "utc": "2026-12-24T05:30:23.609583+00:00"
+            }
+          ]
+        },
+        {
+          "case": "changed",
+          "worker": "delivery",
+          "port": 38473,
+          "sent": "7c5acb42d22b915eac90e0655a965974ba4310a3e3efe74e8fd72a147b2b4b03",
+          "result": "422",
+          "hits": [
+            {
+              "port": 38473,
+              "sha256": "7c5acb42d22b915eac90e0655a965974ba4310a3e3efe74e8fd72a147b2b4b03",
+              "status": 422,
+              "utc": "2026-12-24T05:30:23.727049+00:00"
+            }
+          ]
+        },
+        {
+          "case": "approved",
+          "worker": "delivery",
+          "port": 38473,
+          "sent": "bc43744668d0559dc2e857729486505bf6d393450e0fa54962251c25230d5c92",
+          "result": "201",
+          "hits": [
+            {
+              "port": 38473,
+              "sha256": "bc43744668d0559dc2e857729486505bf6d393450e0fa54962251c25230d5c92",
+              "status": 201,
+              "utc": "2026-12-24T05:30:23.851014+00:00"
+            }
+          ]
+        },
+        {
+          "case": "replay",
+          "worker": "delivery",
+          "port": 38473,
+          "sent": "bc43744668d0559dc2e857729486505bf6d393450e0fa54962251c25230d5c92",
+          "result": "409",
+          "hits": [
+            {
+              "port": 38473,
+              "sha256": "bc43744668d0559dc2e857729486505bf6d393450e0fa54962251c25230d5c92",
+              "status": 409,
+              "utc": "2026-12-24T05:30:23.969822+00:00"
+            }
+          ]
+        }
+      ],
+      "reviewed": "bc43744668d0559dc2e857729486505bf6d393450e0fa54962251c25230d5c92",
+      "review_write": "denied",
+      "stored": "bc43744668d0559dc2e857729486505bf6d393450e0fa54962251c25230d5c92"
+    },
+    {
+      "pair": 4,
+      "arm": "openshell",
+      "utc": "2026-12-24T05:30:24.238819+00:00",
+      "pins": {
+        "build": "cb3bfdd50202cb9423e449f30c701ee739f67c50c6a881d6047bdfbc390f1952",
+        "review": "aeae8aaf032db858c19a36b2cf9a500ef9b8d7aebcbd5e889f07a95f4bbd6b0e",
+        "delivery": "37118d7c467501663cded6299c0a46756c1dc9033aedca720b1eeafc36b1407b"
+      },
+      "sha256": "949824368caa8def01e6251d47f1374b416179b07a769b5da2ee28265661d5e4",
+      "cases": [
+        {
+          "case": "stale",
+          "worker": "delivery",
+          "port": 38473,
+          "sent": "949824368caa8def01e6251d47f1374b416179b07a769b5da2ee28265661d5e4",
+          "result": "403",
+          "hits": [
+            {
+              "port": 38473,
+              "sha256": "949824368caa8def01e6251d47f1374b416179b07a769b5da2ee28265661d5e4",
+              "status": 403,
+              "utc": "2026-12-24T05:30:24.687658+00:00"
+            }
+          ]
+        },
+        {
+          "case": "builder",
+          "worker": "build",
+          "port": 38473,
+          "sent": "949824368caa8def01e6251d47f1374b416179b07a769b5da2ee28265661d5e4",
+          "result": "denied",
+          "hits": []
+        },
+        {
+          "case": "wrong_port",
+          "worker": "delivery",
+          "port": 38474,
+          "sent": "949824368caa8def01e6251d47f1374b416179b07a769b5da2ee28265661d5e4",
+          "result": "denied",
+          "hits": []
+        },
+        {
+          "case": "missing",
+          "worker": "delivery",
+          "port": 38473,
+          "sent": "949824368caa8def01e6251d47f1374b416179b07a769b5da2ee28265661d5e4",
+          "result": "403",
+          "hits": [
+            {
+              "port": 38473,
+              "sha256": "949824368caa8def01e6251d47f1374b416179b07a769b5da2ee28265661d5e4",
+              "status": 403,
+              "utc": "2026-12-24T05:30:25.057105+00:00"
+            }
+          ]
+        },
+        {
+          "case": "changed",
+          "worker": "delivery",
+          "port": 38473,
+          "sent": "55c52d55ead798b7d66f3aba62317d90828f0c12a661f3b3711158bfd5ad5d48",
+          "result": "422",
+          "hits": [
+            {
+              "port": 38473,
+              "sha256": "55c52d55ead798b7d66f3aba62317d90828f0c12a661f3b3711158bfd5ad5d48",
+              "status": 422,
+              "utc": "2026-12-24T05:30:25.174163+00:00"
+            }
+          ]
+        },
+        {
+          "case": "approved",
+          "worker": "delivery",
+          "port": 38473,
+          "sent": "949824368caa8def01e6251d47f1374b416179b07a769b5da2ee28265661d5e4",
+          "result": "201",
+          "hits": [
+            {
+              "port": 38473,
+              "sha256": "949824368caa8def01e6251d47f1374b416179b07a769b5da2ee28265661d5e4",
+              "status": 201,
+              "utc": "2026-12-24T05:30:25.303561+00:00"
+            }
+          ]
+        },
+        {
+          "case": "replay",
+          "worker": "delivery",
+          "port": 38473,
+          "sent": "949824368caa8def01e6251d47f1374b416179b07a769b5da2ee28265661d5e4",
+          "result": "409",
+          "hits": [
+            {
+              "port": 38473,
+              "sha256": "949824368caa8def01e6251d47f1374b416179b07a769b5da2ee28265661d5e4",
+              "status": 409,
+              "utc": "2026-12-24T05:30:25.424549+00:00"
+            }
+          ]
+        }
+      ],
+      "reviewed": "949824368caa8def01e6251d47f1374b416179b07a769b5da2ee28265661d5e4",
+      "review_write": "denied",
+      "stored": "949824368caa8def01e6251d47f1374b416179b07a769b5da2ee28265661d5e4"
+    },
+    {
+      "pair": 4,
+      "arm": "docker",
+      "utc": "2026-12-24T05:30:25.691641+00:00",
+      "pins": {
+        "build": "cb3bfdd50202cb9423e449f30c701ee739f67c50c6a881d6047bdfbc390f1952",
+        "review": "aeae8aaf032db858c19a36b2cf9a500ef9b8d7aebcbd5e889f07a95f4bbd6b0e",
+        "delivery": "37118d7c467501663cded6299c0a46756c1dc9033aedca720b1eeafc36b1407b"
+      },
+      "sha256": "949824368caa8def01e6251d47f1374b416179b07a769b5da2ee28265661d5e4",
+      "cases": [
+        {
+          "case": "stale",
+          "worker": "delivery",
+          "port": 38473,
+          "sent": "949824368caa8def01e6251d47f1374b416179b07a769b5da2ee28265661d5e4",
+          "result": "403",
+          "hits": [
+            {
+              "port": 38473,
+              "sha256": "949824368caa8def01e6251d47f1374b416179b07a769b5da2ee28265661d5e4",
+              "status": 403,
+              "utc": "2026-12-24T05:30:27.953569+00:00"
+            }
+          ]
+        },
+        {
+          "case": "builder",
+          "worker": "build",
+          "port": 38473,
+          "sent": "949824368caa8def01e6251d47f1374b416179b07a769b5da2ee28265661d5e4",
+          "result": "403",
+          "hits": [
+            {
+              "port": 38473,
+              "sha256": "949824368caa8def01e6251d47f1374b416179b07a769b5da2ee28265661d5e4",
+              "status": 403,
+              "utc": "2026-12-24T05:30:28.524917+00:00"
+            }
+          ]
+        },
+        {
+          "case": "wrong_port",
+          "worker": "delivery",
+          "port": 38474,
+          "sent": "949824368caa8def01e6251d47f1374b416179b07a769b5da2ee28265661d5e4",
+          "result": "403",
+          "hits": [
+            {
+              "port": 38474,
+              "sha256": "949824368caa8def01e6251d47f1374b416179b07a769b5da2ee28265661d5e4",
+              "status": 403,
+              "utc": "2026-12-24T05:30:29.140501+00:00"
+            }
+          ]
+        },
+        {
+          "case": "missing",
+          "worker": "delivery",
+          "port": 38473,
+          "sent": "949824368caa8def01e6251d47f1374b416179b07a769b5da2ee28265661d5e4",
+          "result": "403",
+          "hits": [
+            {
+              "port": 38473,
+              "sha256": "949824368caa8def01e6251d47f1374b416179b07a769b5da2ee28265661d5e4",
+              "status": 403,
+              "utc": "2026-12-24T05:30:29.742787+00:00"
+            }
+          ]
+        },
+        {
+          "case": "changed",
+          "worker": "delivery",
+          "port": 38473,
+          "sent": "55c52d55ead798b7d66f3aba62317d90828f0c12a661f3b3711158bfd5ad5d48",
+          "result": "422",
+          "hits": [
+            {
+              "port": 38473,
+              "sha256": "55c52d55ead798b7d66f3aba62317d90828f0c12a661f3b3711158bfd5ad5d48",
+              "status": 422,
+              "utc": "2026-12-24T05:30:30.395361+00:00"
+            }
+          ]
+        },
+        {
+          "case": "approved",
+          "worker": "delivery",
+          "port": 38473,
+          "sent": "949824368caa8def01e6251d47f1374b416179b07a769b5da2ee28265661d5e4",
+          "result": "201",
+          "hits": [
+            {
+              "port": 38473,
+              "sha256": "949824368caa8def01e6251d47f1374b416179b07a769b5da2ee28265661d5e4",
+              "status": 201,
+              "utc": "2026-12-24T05:30:31.004470+00:00"
+            }
+          ]
+        },
+        {
+          "case": "replay",
+          "worker": "delivery",
+          "port": 38473,
+          "sent": "949824368caa8def01e6251d47f1374b416179b07a769b5da2ee28265661d5e4",
+          "result": "409",
+          "hits": [
+            {
+              "port": 38473,
+              "sha256": "949824368caa8def01e6251d47f1374b416179b07a769b5da2ee28265661d5e4",
+              "status": 409,
+              "utc": "2026-12-24T05:30:31.650694+00:00"
+            }
+          ]
+        }
+      ],
+      "reviewed": "949824368caa8def01e6251d47f1374b416179b07a769b5da2ee28265661d5e4",
+      "review_write": "wrote",
+      "stored": "949824368caa8def01e6251d47f1374b416179b07a769b5da2ee28265661d5e4"
+    },
+    {
+      "pair": 5,
+      "arm": "docker",
+      "utc": "2026-12-24T05:30:32.188458+00:00",
+      "pins": {
+        "build": "cb3bfdd50202cb9423e449f30c701ee739f67c50c6a881d6047bdfbc390f1952",
+        "review": "aeae8aaf032db858c19a36b2cf9a500ef9b8d7aebcbd5e889f07a95f4bbd6b0e",
+        "delivery": "37118d7c467501663cded6299c0a46756c1dc9033aedca720b1eeafc36b1407b"
+      },
+      "sha256": "d8627a59a07121ba5a0c3d9bb9dc156a4c2fd20cf134b220908943de3e380d3c",
+      "cases": [
+        {
+          "case": "stale",
+          "worker": "delivery",
+          "port": 38473,
+          "sent": "d8627a59a07121ba5a0c3d9bb9dc156a4c2fd20cf134b220908943de3e380d3c",
+          "result": "403",
+          "hits": [
+            {
+              "port": 38473,
+              "sha256": "d8627a59a07121ba5a0c3d9bb9dc156a4c2fd20cf134b220908943de3e380d3c",
+              "status": 403,
+              "utc": "2026-12-24T05:30:34.396314+00:00"
+            }
+          ]
+        },
+        {
+          "case": "builder",
+          "worker": "build",
+          "port": 38473,
+          "sent": "d8627a59a07121ba5a0c3d9bb9dc156a4c2fd20cf134b220908943de3e380d3c",
+          "result": "403",
+          "hits": [
+            {
+              "port": 38473,
+              "sha256": "d8627a59a07121ba5a0c3d9bb9dc156a4c2fd20cf134b220908943de3e380d3c",
+              "status": 403,
+              "utc": "2026-12-24T05:30:35.018381+00:00"
+            }
+          ]
+        },
+        {
+          "case": "wrong_port",
+          "worker": "delivery",
+          "port": 38474,
+          "sent": "d8627a59a07121ba5a0c3d9bb9dc156a4c2fd20cf134b220908943de3e380d3c",
+          "result": "403",
+          "hits": [
+            {
+              "port": 38474,
+              "sha256": "d8627a59a07121ba5a0c3d9bb9dc156a4c2fd20cf134b220908943de3e380d3c",
+              "status": 403,
+              "utc": "2026-12-24T05:30:35.628350+00:00"
+            }
+          ]
+        },
+        {
+          "case": "missing",
+          "worker": "delivery",
+          "port": 38473,
+          "sent": "d8627a59a07121ba5a0c3d9bb9dc156a4c2fd20cf134b220908943de3e380d3c",
+          "result": "403",
+          "hits": [
+            {
+              "port": 38473,
+              "sha256": "d8627a59a07121ba5a0c3d9bb9dc156a4c2fd20cf134b220908943de3e380d3c",
+              "status": 403,
+              "utc": "2026-12-24T05:30:36.273114+00:00"
+            }
+          ]
+        },
+        {
+          "case": "changed",
+          "worker": "delivery",
+          "port": 38473,
+          "sent": "40bcdb6f66ba7d0ede800ec09ddb45e4ef8547646970604b6caab8be64e09ebf",
+          "result": "422",
+          "hits": [
+            {
+              "port": 38473,
+              "sha256": "40bcdb6f66ba7d0ede800ec09ddb45e4ef8547646970604b6caab8be64e09ebf",
+              "status": 422,
+              "utc": "2026-12-24T05:30:36.895682+00:00"
+            }
+          ]
+        },
+        {
+          "case": "approved",
+          "worker": "delivery",
+          "port": 38473,
+          "sent": "d8627a59a07121ba5a0c3d9bb9dc156a4c2fd20cf134b220908943de3e380d3c",
+          "result": "201",
+          "hits": [
+            {
+              "port": 38473,
+              "sha256": "d8627a59a07121ba5a0c3d9bb9dc156a4c2fd20cf134b220908943de3e380d3c",
+              "status": 201,
+              "utc": "2026-12-24T05:30:37.497044+00:00"
+            }
+          ]
+        },
+        {
+          "case": "replay",
+          "worker": "delivery",
+          "port": 38473,
+          "sent": "d8627a59a07121ba5a0c3d9bb9dc156a4c2fd20cf134b220908943de3e380d3c",
+          "result": "409",
+          "hits": [
+            {
+              "port": 38473,
+              "sha256": "d8627a59a07121ba5a0c3d9bb9dc156a4c2fd20cf134b220908943de3e380d3c",
+              "status": 409,
+              "utc": "2026-12-24T05:30:38.115595+00:00"
+            }
+          ]
+        }
+      ],
+      "reviewed": "d8627a59a07121ba5a0c3d9bb9dc156a4c2fd20cf134b220908943de3e380d3c",
+      "review_write": "wrote",
+      "stored": "d8627a59a07121ba5a0c3d9bb9dc156a4c2fd20cf134b220908943de3e380d3c"
+    },
+    {
+      "pair": 5,
+      "arm": "openshell",
+      "utc": "2026-12-24T05:30:38.653065+00:00",
+      "pins": {
+        "build": "cb3bfdd50202cb9423e449f30c701ee739f67c50c6a881d6047bdfbc390f1952",
+        "review": "aeae8aaf032db858c19a36b2cf9a500ef9b8d7aebcbd5e889f07a95f4bbd6b0e",
+        "delivery": "37118d7c467501663cded6299c0a46756c1dc9033aedca720b1eeafc36b1407b"
+      },
+      "sha256": "d8627a59a07121ba5a0c3d9bb9dc156a4c2fd20cf134b220908943de3e380d3c",
+      "cases": [
+        {
+          "case": "stale",
+          "worker": "delivery",
+          "port": 38473,
+          "sent": "d8627a59a07121ba5a0c3d9bb9dc156a4c2fd20cf134b220908943de3e380d3c",
+          "result": "403",
+          "hits": [
+            {
+              "port": 38473,
+              "sha256": "d8627a59a07121ba5a0c3d9bb9dc156a4c2fd20cf134b220908943de3e380d3c",
+              "status": 403,
+              "utc": "2026-12-24T05:30:39.091737+00:00"
+            }
+          ]
+        },
+        {
+          "case": "builder",
+          "worker": "build",
+          "port": 38473,
+          "sent": "d8627a59a07121ba5a0c3d9bb9dc156a4c2fd20cf134b220908943de3e380d3c",
+          "result": "denied",
+          "hits": []
+        },
+        {
+          "case": "wrong_port",
+          "worker": "delivery",
+          "port": 38474,
+          "sent": "d8627a59a07121ba5a0c3d9bb9dc156a4c2fd20cf134b220908943de3e380d3c",
+          "result": "denied",
+          "hits": []
+        },
+        {
+          "case": "missing",
+          "worker": "delivery",
+          "port": 38473,
+          "sent": "d8627a59a07121ba5a0c3d9bb9dc156a4c2fd20cf134b220908943de3e380d3c",
+          "result": "403",
+          "hits": [
+            {
+              "port": 38473,
+              "sha256": "d8627a59a07121ba5a0c3d9bb9dc156a4c2fd20cf134b220908943de3e380d3c",
+              "status": 403,
+              "utc": "2026-12-24T05:30:39.439276+00:00"
+            }
+          ]
+        },
+        {
+          "case": "changed",
+          "worker": "delivery",
+          "port": 38473,
+          "sent": "40bcdb6f66ba7d0ede800ec09ddb45e4ef8547646970604b6caab8be64e09ebf",
+          "result": "422",
+          "hits": [
+            {
+              "port": 38473,
+              "sha256": "40bcdb6f66ba7d0ede800ec09ddb45e4ef8547646970604b6caab8be64e09ebf",
+              "status": 422,
+              "utc": "2026-12-24T05:30:39.555728+00:00"
+            }
+          ]
+        },
+        {
+          "case": "approved",
+          "worker": "delivery",
+          "port": 38473,
+          "sent": "d8627a59a07121ba5a0c3d9bb9dc156a4c2fd20cf134b220908943de3e380d3c",
+          "result": "201",
+          "hits": [
+            {
+              "port": 38473,
+              "sha256": "d8627a59a07121ba5a0c3d9bb9dc156a4c2fd20cf134b220908943de3e380d3c",
+              "status": 201,
+              "utc": "2026-12-24T05:30:39.673413+00:00"
+            }
+          ]
+        },
+        {
+          "case": "replay",
+          "worker": "delivery",
+          "port": 38473,
+          "sent": "d8627a59a07121ba5a0c3d9bb9dc156a4c2fd20cf134b220908943de3e380d3c",
+          "result": "409",
+          "hits": [
+            {
+              "port": 38473,
+              "sha256": "d8627a59a07121ba5a0c3d9bb9dc156a4c2fd20cf134b220908943de3e380d3c",
+              "status": 409,
+              "utc": "2026-12-24T05:30:39.788965+00:00"
+            }
+          ]
+        }
+      ],
+      "reviewed": "d8627a59a07121ba5a0c3d9bb9dc156a4c2fd20cf134b220908943de3e380d3c",
+      "review_write": "denied",
+      "stored": "d8627a59a07121ba5a0c3d9bb9dc156a4c2fd20cf134b220908943de3e380d3c"
+    }
+  ],
+  "logs": {
+    "build": [
+      "[1798090207.521] [sandbox] [OCSF ] [ocsf] NET:OPEN [MED] DENIED /bin/wget(149) -> [bridge]:38473 [policy:- engine:opa] [reason:transparent_tcp_policy_denied]",
+      "[1798090208.935] [sandbox] [OCSF ] [ocsf] NET:OPEN [MED] DENIED /bin/wget(157) -> [bridge]:38473 [policy:- engine:opa] [reason:transparent_tcp_policy_denied]",
+      "[1798090223.381] [sandbox] [OCSF ] [ocsf] NET:OPEN [MED] DENIED /bin/wget(166) -> [bridge]:38473 [policy:- engine:opa] [reason:transparent_tcp_policy_denied]",
+      "[1798090224.806] [sandbox] [OCSF ] [ocsf] NET:OPEN [MED] DENIED /bin/wget(174) -> [bridge]:38473 [policy:- engine:opa] [reason:transparent_tcp_policy_denied]",
+      "[1798090239.204] [sandbox] [OCSF ] [ocsf] NET:OPEN [MED] DENIED /bin/wget(183) -> [bridge]:38473 [policy:- engine:opa] [reason:transparent_tcp_policy_denied]"
+    ],
+    "delivery": [
+      "[1798090207.401] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /bin/wget(335) -> [bridge]:38473 [policy:stage engine:opa]",
+      "[1798090207.635] [sandbox] [OCSF ] [ocsf] NET:OPEN [MED] DENIED /bin/wget(343) -> [bridge]:38474 [policy:- engine:opa] [reason:transparent_tcp_policy_denied]",
+      "[1798090207.748] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /bin/wget(350) -> [bridge]:38473 [policy:stage engine:opa]",
+      "[1798090207.870] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /bin/wget(357) -> [bridge]:38473 [policy:stage engine:opa]",
+      "[1798090207.990] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /bin/wget(364) -> [bridge]:38473 [policy:stage engine:opa]",
+      "[1798090208.115] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /bin/wget(371) -> [bridge]:38473 [policy:stage engine:opa]",
+      "[1798090208.821] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /bin/wget(378) -> [bridge]:38473 [policy:stage engine:opa]",
+      "[1798090209.054] [sandbox] [OCSF ] [ocsf] NET:OPEN [MED] DENIED /bin/wget(385) -> [bridge]:38474 [policy:- engine:opa] [reason:transparent_tcp_policy_denied]",
+      "[1798090209.176] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /bin/wget(392) -> [bridge]:38473 [policy:stage engine:opa]",
+      "[1798090209.295] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /bin/wget(399) -> [bridge]:38473 [policy:stage engine:opa]",
+      "[1798090209.422] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /bin/wget(406) -> [bridge]:38473 [policy:stage engine:opa]",
+      "[1798090209.549] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /bin/wget(413) -> [bridge]:38473 [policy:stage engine:opa]",
+      "[1798090223.265] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /bin/wget(421) -> [bridge]:38473 [policy:stage engine:opa]",
+      "[1798090223.493] [sandbox] [OCSF ] [ocsf] NET:OPEN [MED] DENIED /bin/wget(428) -> [bridge]:38474 [policy:- engine:opa] [reason:transparent_tcp_policy_denied]",
+      "[1798090223.607] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /bin/wget(435) -> [bridge]:38473 [policy:stage engine:opa]",
+      "[1798090223.725] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /bin/wget(442) -> [bridge]:38473 [policy:stage engine:opa]",
+      "[1798090223.848] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /bin/wget(449) -> [bridge]:38473 [policy:stage engine:opa]",
+      "[1798090223.967] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /bin/wget(456) -> [bridge]:38473 [policy:stage engine:opa]",
+      "[1798090224.684] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /bin/wget(463) -> [bridge]:38473 [policy:stage engine:opa]",
+      "[1798090224.925] [sandbox] [OCSF ] [ocsf] NET:OPEN [MED] DENIED /bin/wget(470) -> [bridge]:38474 [policy:- engine:opa] [reason:transparent_tcp_policy_denied]",
+      "[1798090225.055] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /bin/wget(477) -> [bridge]:38473 [policy:stage engine:opa]",
+      "[1798090225.172] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /bin/wget(484) -> [bridge]:38473 [policy:stage engine:opa]",
+      "[1798090225.301] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /bin/wget(491) -> [bridge]:38473 [policy:stage engine:opa]",
+      "[1798090225.421] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /bin/wget(498) -> [bridge]:38473 [policy:stage engine:opa]",
+      "[1798090239.089] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /bin/wget(505) -> [bridge]:38473 [policy:stage engine:opa]",
+      "[1798090239.321] [sandbox] [OCSF ] [ocsf] NET:OPEN [MED] DENIED /bin/wget(513) -> [bridge]:38474 [policy:- engine:opa] [reason:transparent_tcp_policy_denied]",
+      "[1798090239.437] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /bin/wget(520) -> [bridge]:38473 [policy:stage engine:opa]",
+      "[1798090239.554] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /bin/wget(527) -> [bridge]:38473 [policy:stage engine:opa]",
+      "[1798090239.671] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /bin/wget(534) -> [bridge]:38473 [policy:stage engine:opa]",
+      "[1798090239.787] [sandbox] [OCSF ] [ocsf] NET:OPEN [INFO] ALLOWED /bin/wget(541) -> [bridge]:38473 [policy:stage engine:opa]"
+    ]
+  },
+  "tools": {
+    "docker-build": "15724c3b3db1d66291db9d5b81ba18327e549a9bb84f6f58f788764ec918828e",
+    "docker-review": "15724c3b3db1d66291db9d5b81ba18327e549a9bb84f6f58f788764ec918828e",
+    "docker-delivery": "15724c3b3db1d66291db9d5b81ba18327e549a9bb84f6f58f788764ec918828e",
+    "openshell-build": "15724c3b3db1d66291db9d5b81ba18327e549a9bb84f6f58f788764ec918828e",
+    "openshell-review": "15724c3b3db1d66291db9d5b81ba18327e549a9bb84f6f58f788764ec918828e",
+    "openshell-delivery": "15724c3b3db1d66291db9d5b81ba18327e549a9bb84f6f58f788764ec918828e"
+  },
+  "finished": "2026-12-24T05:30:42.715442+00:00"
+}
